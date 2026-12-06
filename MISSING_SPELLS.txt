@@ -1,0 +1,93 @@
+MISSING SPELLS — 2024 Player's Handbook
+Compared against the current website spell library and the XPHB spell-name index (391 entries).
+Name matches only; some entries may be SRD equivalents under different names. No rules text included.
+Theros: no separate spell list verified; review Mythic Odysseys of Theros PDF when available.
+
+CANTRIPS
+[ ] Blade Ward
+[ ] Friends
+[ ] Mind Sliver
+[ ] Thorn Whip
+[ ] Thunderclap
+[ ] Toll the Dead
+[ ] Word of Radiance
+
+LEVEL 1
+[ ] Armor of Agathys
+[ ] Arms of Hadar
+[ ] Compelled Duel
+[ ] Hail of Thorns
+[ ] Tasha's Hideous Laughter
+[ ] Tenser's Floating Disk
+[ ] Thunderous Smite
+[ ] Witch Bolt
+[ ] Wrathful Smite
+
+LEVEL 2
+[ ] Arcane Vigor
+[ ] Beast Sense
+[ ] Cloud of Daggers
+[ ] Cordon of Arrows
+[ ] Crown of Madness
+[ ] Melf's Acid Arrow
+[ ] Nystul's Magic Aura
+[ ] Summon Beast
+
+LEVEL 3
+[ ] Aura of Vitality
+[ ] Blinding Smite
+[ ] Conjure Barrage
+[ ] Crusader's Mantle
+[ ] Elemental Weapon
+[ ] Feign Death
+[ ] Hunger of Hadar
+[ ] Leomund's Tiny Hut
+[ ] Lightning Arrow
+[ ] Summon Fey
+[ ] Summon Undead
+
+LEVEL 4
+[ ] Aura of Purity
+[ ] Evard's Black Tentacles
+[ ] Fount of Moonlight
+[ ] Grasping Vine
+[ ] Leomund's Secret Chest
+[ ] Mordenkainen's Faithful Hound
+[ ] Mordenkainen's Private Sanctum
+[ ] Otiluke's Resilient Sphere
+[ ] Staggering Smite
+[ ] Summon Aberration
+[ ] Summon Construct
+[ ] Summon Elemental
+
+LEVEL 5
+[ ] Banishing Smite
+[ ] Bigby's Hand
+[ ] Circle of Power
+[ ] Conjure Volley
+[ ] Destructive Wave
+[ ] Jallarzi's Storm of Radiance
+[ ] Rary's Telepathic Bond
+[ ] Steel Wind Strike
+[ ] Summon Celestial
+[ ] Swift Quiver
+[ ] Synaptic Static
+[ ] Yolande's Regal Presence
+
+LEVEL 6
+[ ] Arcane Gate
+[ ] Drawmij's Instant Summons
+[ ] Otiluke's Freezing Sphere
+[ ] Otto's Irresistible Dance
+[ ] Summon Fiend
+[ ] Tasha's Bubbling Cauldron
+
+LEVEL 7
+[ ] Mordenkainen's Magnificent Mansion
+[ ] Mordenkainen's Sword
+[ ] Power Word Fortify
+
+LEVEL 8
+[ ] Telepathy
+
+LEVEL 9
