@@ -72,3 +72,5 @@ Interactive battle maps and token movement; continue physical maps.
 - Cucumber implemented; verify expertise and browser rendering.
 
 - Celery browser test; confirm armor, ancestry, cantrip source.
+
+- Verify DM reference menus for assigned and unassigned combatants in live browser. Celery accepted by DM.

@@ -134,3 +134,5 @@ Added Cucumber level 5 Soulknife, psionic dice, Cunning Strike, weapon masteries
 Added Celery Moon Druid; shared Wild Shape supports CR 1 and Moon AC/temp HP.
 
 DM allows all published books; added Syluné's Viper and Aura of Vitality to Celery and spell library.
+
+DM combat reference now includes every initiative entry, including player-owned characters, using the same shared ability renderer. Player ownership filtering unchanged.
