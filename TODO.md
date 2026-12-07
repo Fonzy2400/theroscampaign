@@ -80,3 +80,5 @@ Interactive battle maps and token movement; continue physical maps.
 - Verify Gerry live; confirm Fighting Style, origin feat and preparation choices; expand non-SRD Paladin spell coverage.
 
 - Publish updated firestore.rules.txt; live-test owner/DM resource and status permissions, clear/remove cleanup and mobile layout. Rules not deployed by GitHub.
+
+Billiam sheet and NPC combat integration implemented; live verification pending.

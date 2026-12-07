@@ -2108,3 +2108,318 @@ window.TherosCharacters['Gerry WithaGee']={
   ]
 };
 window.TherosPietyAudit['Gerry WithaGee']={"Kruphix":8,"Phenax":3,"Ephara":2,"Iroas":1,"Xenagos":0};
+
+window.TherosCharacters.Billiam={
+  "name": "Billiam",
+  "level": 5,
+  "species": "Human",
+  "class": "Cleric — Grave Domain",
+  "background": "Acolyte",
+  "deity": "Erebos",
+  "ac": 20,
+  "maxHP": 53,
+  "speed": 30,
+  "proficiency": 3,
+  "spellDC": 15,
+  "spellAttack": 7,
+  "abilities": [
+    [
+      "STR",
+      16
+    ],
+    [
+      "DEX",
+      12
+    ],
+    [
+      "CON",
+      16
+    ],
+    [
+      "INT",
+      12
+    ],
+    [
+      "WIS",
+      18
+    ],
+    [
+      "CHA",
+      14
+    ]
+  ],
+  "saveProficiencies": [
+    "WIS",
+    "CHA"
+  ],
+  "skillProficiencies": [
+    "Insight",
+    "Medicine",
+    "Religion",
+    "Perception",
+    "History"
+  ],
+  "expertise": [],
+  "slots": [
+    4,
+    3,
+    2
+  ],
+  "features": [
+    [
+      "Divine Order — Protector",
+      "Passive",
+      "Heavy armor and martial weapon proficiency."
+    ],
+    [
+      "Channel Divinity",
+      "Other combat ability",
+      "Two uses; regain one on a short rest and all on a long rest."
+    ],
+    [
+      "Divine Spark",
+      "Action",
+      "Expend Channel Divinity; target within 30 feet regains 1d8+4 HP or makes a Constitution save (DC 15), taking 1d8+4 radiant or necrotic damage on failure, half on success."
+    ],
+    [
+      "Turn Undead",
+      "Action",
+      "Expend Channel Divinity; undead within 30 feet make a Wisdom save (DC 15) or become frightened and incapacitated for 1 minute, attempting to move away. Ends on damage or incapacitation of Billiam. Sear Undead deals 4d8 radiant damage to each undead that fails."
+    ],
+    [
+      "Circle of Mortality",
+      "Other combat ability",
+      "When restoring HP with a spell to a creature at 0 HP, use the maximum result of each healing die. Spare the Dying has a 30-foot range and can be cast as a bonus action."
+    ],
+    [
+      "Eyes of the Grave",
+      "Action",
+      "Until the end of your next turn, sense undead within 60 feet not behind total cover or protected from divination. Four uses per long rest."
+    ],
+    [
+      "Path to the Grave",
+      "Action",
+      "Expend Channel Divinity; curse a creature within 30 feet until the end of your next turn. The next attack that hits it deals damage to which it has vulnerability, then the curse ends."
+    ],
+    [
+      "Resourceful",
+      "Passive",
+      "Gain Heroic Inspiration after a long rest."
+    ],
+    [
+      "Tough",
+      "Passive",
+      "Maximum HP increased by 10."
+    ],
+    [
+      "Magic Initiate (Cleric)",
+      "Other combat ability",
+      "Guidance and Thaumaturgy; Bless once per long rest without a slot, also castable with slots. Wisdom."
+    ],
+    [
+      "Erebos's Devotee",
+      "Other combat ability",
+      "Inflict Wounds granted by Erebos; four free casts per long rest using Wisdom."
+    ],
+    [
+      "Phenax's Devotee",
+      "Other combat ability",
+      "Disguise Self twice per long rest using Charisma; shadow retains original appearance."
+    ]
+  ],
+  "spells": [
+    [
+      "Guidance",
+      0,
+      "Action",
+      "Touch",
+      "You touch a willing creature and choose a skill. Until \nthe spell ends, the creature adds 1d4 to any ability \ncheck using the chosen skill."
+    ],
+    [
+      "Sacred Flame",
+      0,
+      "Action",
+      "60 feet",
+      "Flame-like radiance descends on a creature that you \ncan see within range. The target must succeed on \na Dexterity saving throw or take 1d8 Radiant dam-\nage. The target gains no benefit from Half Cover or \nThree-Quarters Cover for this save.\n\t Cantrip Upgrade. The damage increases by 1d8 \nwhen you reach levels 5 (2d8), 11 (3d8), and 17 \n(4d8)."
+    ],
+    [
+      "Toll the Dead",
+      0,
+      "Action",
+      "60 feet",
+      "Wisdom save; 2d8 necrotic damage, or 2d12 if target is missing any HP."
+    ],
+    [
+      "Thaumaturgy",
+      0,
+      "Action",
+      "30 feet",
+      "You manifest a minor wonder within range. You cre-\nate one of the effects below within range. If you cast \nthis spell multiple times, you can have up to three of \nits 1-minute effects active at a time.\n\t Altered Eyes. You alter the appearance of your \neyes for 1 minute.\n\t Booming Voice. Your voice booms up to three \ntimes as loud as normal for 1 minute. For the dura-\ntion, you have Advantage on Charisma (Intimida-\ntion) checks.\n\t Fire Play. You cause flames to flicker, brighten, \ndim, or change color for 1 minute.\n\t Invisible Hand. You instantaneously cause an un-\nlocked door or window to fly open or slam shut.\n\t Phantom Sound. You create an instantaneous \nsound that originates from a point of your choice \nwithin range, such as a rumble of thunder, the cry of \na raven, or ominous whispers.\n\t Tremors. You cause harmless tremors in the \nground for 1 minute."
+    ],
+    [
+      "Spare the Dying",
+      0,
+      "Bonus action",
+      "30 feet",
+      "Choose a creature within range that has 0 Hit Points \nand isn’t dead. The creature becomes Stable.\n\t Cantrip Upgrade. The range doubles when you \nreach levels 5 (30 feet), 11 (60 feet), and 17 (120 \nfeet)."
+    ],
+    [
+      "Bless",
+      1,
+      "Action",
+      "30 feet",
+      "You bless up to three creatures within range. When-\never a target makes an attack roll or a saving throw \nbefore the spell ends, the target adds 1d4 to the at-\ntack roll or save.\n\t Using a Higher-Level Spell Slot. You can target \none additional creature for each spell slot level \nabove 1."
+    ],
+    [
+      "Cure Wounds",
+      1,
+      "Action",
+      "Touch",
+      "A creature you touch regains a number of Hit Points \nequal to 2d8 plus your spellcasting ability modifier.\n\t Using a Higher-Level Spell Slot. The healing in-\ncreases by 2d8 for each spell slot level above 1."
+    ],
+    [
+      "Healing Word",
+      1,
+      "Bonus action",
+      "60 feet",
+      "A creature of your choice that you can see within \nrange regains Hit Points equal to 2d4 plus your \nspellcasting ability modifier.\n\t Using a Higher-Level Spell Slot. The healing in-\ncreases by 2d4 for each spell slot level above 1."
+    ],
+    [
+      "Bane",
+      1,
+      "Action",
+      "30 feet",
+      "Up to three creatures of your choice that you can \nsee within range must each make a Charisma saving \nthrow. Whenever a target that fails this save makes \nan attack roll or a saving throw before the spell \nends, the target must subtract 1d4 from the attack \nroll or save.\n\t Using a Higher-Level Spell Slot. You can target \none additional creature for each spell slot level \nabove 1."
+    ],
+    [
+      "False Life",
+      1,
+      "Action",
+      "Self",
+      "You gain 2d4 + 4 Temporary Hit Points.\n\t Using a Higher-Level Spell Slot. You gain 5 addi-\ntional Temporary Hit Points for each spell slot level \nabove 1."
+    ],
+    [
+      "Aid",
+      2,
+      "Action",
+      "30 feet",
+      "Choose up to three creatures within range. Each \ntarget’s Hit Point maximum and current Hit Points \nincrease by 5 for the duration.\n\t Using a Higher-Level Spell Slot. Each target’s Hit \nPoints increase by 5 for each spell slot level above 2."
+    ],
+    [
+      "Lesser Restoration",
+      2,
+      "Bonus action",
+      "Touch",
+      "You touch a creature and end one condition on it: \nBlinded, Deafened, Paralyzed, or Poisoned."
+    ],
+    [
+      "Spiritual Weapon",
+      2,
+      "Bonus action",
+      "60 feet",
+      "You create a floating, spectral force that resembles \na weapon of your choice and lasts for the duration. \nThe force appears within range in a space of your \nchoice, and you can immediately make one melee \nspell attack against one creature within 5 feet of the \nforce. On a hit, the target takes Force damage equal \nto 1d8 plus your spellcasting ability modifier.\n\t As a Bonus Action on your later turns, you can \nmove the force up to 20 feet and repeat the attack \nagainst a creature within 5 feet of it.\n\t Using a Higher-Level Spell Slot. The damage in-\ncreases by 1d8 for every slot level above 2."
+    ],
+    [
+      "Gentle Repose",
+      2,
+      "Action",
+      "Touch",
+      "You touch a corpse or other remains. For the dura-\ntion, the target is protected from decay and can’t \nbecome Undead.\n\t The spell also effectively extends the time limit on \nraising the target from the dead, since days spent \nunder the influence of this spell don’t count against \nthe time limit of spells such as Raise Dead."
+    ],
+    [
+      "Ray of Enfeeblement",
+      2,
+      "Action",
+      "60 feet",
+      "A beam of enervating energy shoots from you to-\nward a creature within range. The target must \nmake a Constitution saving throw. On a successful \nsave, the target has Disadvantage on the next attack \nroll it makes until the start of your next turn.\n\t On a failed save, the target has Disadvantage on \nStrength-based D20 Tests for the duration. During \nthat time, it also subtracts 1d8 from all its damage \nrolls. The target repeats the save at the end of each \nof its turns, ending the spell on a success."
+    ],
+    [
+      "Spirit Guardians",
+      3,
+      "Action",
+      "Self",
+      "Protective spirits flit around you in a 15-foot Ema-\nnation for the duration. If you are good or neutral, \ntheir spectral form appears angelic or fey (your \nchoice). If you are evil, they appear fiendish.\n\t When you cast this spell, you can designate crea-\ntures to be unaffected by it. Any other creature’s \nSpeed is halved in the Emanation, and whenever the \nEmanation enters a creature’s space and whenever \n\na creature enters the Emanation or ends its turn \nthere, the creature must make a Wisdom saving \nthrow. On a failed save, the creature takes 3d8 Ra-\ndiant damage (if you are good or neutral) or 3d8 Ne-\ncrotic damage (if you are evil). On a successful save, \nthe creature takes half as much damage. A creature \nmakes this save only once per turn.\n\t Using a Higher-Level Spell Slot. The damage in-\ncreases by 1d8 for each spell slot level above 3."
+    ],
+    [
+      "Revivify",
+      3,
+      "Action",
+      "Touch",
+      "You touch a creature that has died within the last \nminute. That creature revives with 1 Hit Point. This \nspell can’t revive a creature that has died of old age, \nnor does it restore any missing body parts."
+    ],
+    [
+      "Vampiric Touch",
+      3,
+      "Action",
+      "Self",
+      "The touch of your shadow-wreathed hand can si-\nphon life force from others to heal your wounds. \nMake a melee spell attack against one creature \nwithin reach. On a hit, the target takes 3d6 Necrotic \ndamage, and you regain Hit Points equal to half the \namount of Necrotic damage dealt.\n\t Until the spell ends, you can make the attack again \non each of your turns as a Magic action, targeting \nthe same creature or a different one.\n\t Using a Higher-Level Spell Slot. The damage in-\ncreases by 1d6 for each spell slot level above 3."
+    ],
+    [
+      "Disguise Self",
+      1,
+      "Action",
+      "Self",
+      "You make yourself-including your clothing, armor, \nweapons, and other belongings on your person-\nlook different until the spell ends. You can seem \n1 foot shorter or taller and can appear heavier or \nlighter. You must adopt a form that has the same \nbasic arrangement of limbs as you have. Otherwise, \nthe extent of the illusion is up to you.\n\t The changes wrought by this spell fail to hold \nup to physical inspection. For example, if you use \nthis spell to add a hat to your outfit, objects pass \nthrough the hat, and anyone who touches it would \nfeel nothing.\n\t To discern that you are disguised, a creature must \ntake the Study action to inspect your appearance \nand succeed on an Intelligence (Investigation) check \nagainst your spell save DC."
+    ],
+    [
+      "Inflict Wounds",
+      1,
+      "Action",
+      "Touch",
+      "A creature you touch makes a Constitution saving \nthrow, taking 2d10 Necrotic damage on a failed save \nor half as much damage on a successful one.\n\t Using a Higher-Level Spell Slot. The damage in-\ncreases by 1d10 for each spell slot level above 1."
+    ]
+  ],
+  "attacks": [
+    [
+      "Mace",
+      "Action",
+      "+6 to hit; 1d6+3 bludgeoning."
+    ],
+    [
+      "Opportunity Attack",
+      "Reaction",
+      "Make one melee attack against a visible creature leaving your reach using its movement, action, bonus action or reaction."
+    ]
+  ],
+  "equipment": [
+    "Plate armor",
+    "Shield",
+    "Mace",
+    "Holy symbol",
+    "Priest's pack"
+  ],
+  "notes": "Common. DM-controlled NPC.",
+  "piety": [
+    {
+      "deity": "Erebos",
+      "score": 8,
+      "blessings": [
+        {
+          "name": "Erebos's Devotee",
+          "description": "Cast Inflict Wounds four times per long rest without a spell slot using Wisdom."
+        }
+      ]
+    },
+    {
+      "deity": "Phenax",
+      "score": 4,
+      "blessings": [
+        {
+          "name": "Phenax's Devotee",
+          "description": "Cast Disguise Self twice per long rest without a spell slot using Charisma. Your shadow retains your original appearance."
+        }
+      ]
+    },
+    {
+      "deity": "Ephara",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Iroas",
+      "score": 1,
+      "blessings": []
+    }
+  ]
+};
+window.TherosPietyAudit.Billiam={Erebos:8,Phenax:4,Ephara:1,Iroas:1};
