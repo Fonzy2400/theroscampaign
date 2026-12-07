@@ -121,3 +121,6 @@ Character combat spell lists are nested under Spellcasting within Actions, Bonus
 
 
 Added static Piety working ledger and Recaps archive; shared attendance awards pending. No Firebase changes.
+
+
+DM approved shared awards regardless of attendance; grouped piety by deity and synchronized Vida/Ecosynth balances. Kruphix shown even below threshold.

@@ -552,10 +552,7 @@ window.therosAppendPiety=function(parent,character){const d=document.createEleme
 
 /* Piety audit: confirmed individual awards and explicitly confirmed shared awards.
    Attendance-dependent awards remain provisional until roster reconciliation. */
-window.TherosPietyAudit = {
- Ecosynth: {Nylea:10,Ephara:3,Phenax:2,Klothys:3,Erebos:0,Iroas:1,Xenagos:1,Kruphix:1,Karametra:1},
- Vida: {Karametra:10,Ephara:3,Phenax:2,Kruphix:3,Iroas:1,Erebos:-1}
-};
+window.TherosPietyAudit = {"Ecosynth":{"Nylea":10,"Iroas":1,"Ephara":4,"Klothys":3,"Phenax":3,"Erebos":0,"Xenagos":1,"Karametra":1,"Kruphix":1},"Vida":{"Karametra":10,"Iroas":1,"Ephara":4,"Kruphix":3,"Phenax":3,"Erebos":-1}};
 (function(){
  const c=window.TherosCharacters;
  const add=(ch,name,level,type,range,description)=>{const existing=ch.spells.find(s=>s[0]===name);if(existing)existing[4]+=" "+description;else ch.spells.push([name,level,type,range,description]);};
@@ -571,3 +568,21 @@ window.TherosPietyAudit = {
   if(grant("Nylea",10,"Nylea's Votary","Speak with Animals: three free castings per long rest using Wisdom; advantage on saves against being poisoned."))add(ch,"Speak with Animals",1,"Action","Self","Nylea's Votary: three free castings per long rest using Wisdom.");
  }
 })();
+
+window.therosAppendPiety=function(parent,character){
+ if(!parent)return;
+ const make=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e;};
+ const outer=make('details');outer.append(make('summary','Piety'));
+ for(const god of character?.piety||[]){
+  if(!god.blessings?.length && god.deity!=='Kruphix')continue;
+  const group=make('details');group.append(make('summary',god.deity),make('p','Piety '+god.score));
+  for(const blessing of god.blessings){const b=make('details');b.append(make('summary',blessing.name),make('p',blessing.description));group.append(b);}
+  if(!god.blessings?.length)group.append(make('p','No unlocked blessings; first threshold is 3 piety.'));
+  outer.append(group);
+ }
+ if(outer.children.length===1)outer.append(make('p','No piety blessings recorded.'));
+ parent.append(outer);
+};
+(function(){for(const ch of [window.TherosCharacters.Ecosynth,window.TherosCharacters.Vida]){
+ const god=ch.piety.find(g=>g.deity==='Phenax');if(god?.score>=3){god.blessings.push({name:"Phenax's Devotee",description:"Cast Disguise Self without a spell slot a number of times equal to your Charisma modifier (minimum one) per long rest; Charisma."});ch.spells.push(["Disguise Self",1,"Action","Self","Phenax: free casts equal to Charisma modifier (minimum one) per long rest; change your apparent appearance for 1 hour."]);}
+}})();

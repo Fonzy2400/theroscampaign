@@ -62,3 +62,5 @@ Interactive battle maps and token movement; continue physical maps.
 
 - Reconcile shared piety attendance and synchronize character sheets with ledger.
 - Low priority: Billiam level 5 Grave Domain cleric (2024).
+
+- Shared attendance ruling resolved; verify remaining blessing descriptions and character sheet rendering.
