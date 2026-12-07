@@ -71,4 +71,4 @@ Interactive battle maps and token movement; continue physical maps.
 
 - Cucumber implemented; verify expertise and browser rendering.
 
-- Celery browser test; identify Sylune's Viper and confirm armor, ancestry, cantrip source.
+- Celery browser test; confirm armor, ancestry, cantrip source.

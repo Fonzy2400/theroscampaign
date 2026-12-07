@@ -132,3 +132,5 @@ Added Aristos level 5 Lore Bard, expertise, Jack of All Trades, piety and shared
 Added Cucumber level 5 Soulknife, psionic dice, Cunning Strike, weapon masteries and piety.
 
 Added Celery Moon Druid; shared Wild Shape supports CR 1 and Moon AC/temp HP.
+
+DM allows all published books; added Syluné's Viper and Aura of Vitality to Celery and spell library.

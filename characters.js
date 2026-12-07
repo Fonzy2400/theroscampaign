@@ -1476,3 +1476,6 @@ window.TherosCharacters.Celery={
   ]
 };
 window.TherosPietyAudit.Celery={"Nylea":8,"Phenax":4,"Ephara":3,"Kruphix":3,"Karametra":2,"Iroas":1,"Erebos":-1};
+
+window.TherosCharacters.Celery.spells.push(["Syluné's Viper",3,"Bonus action","Self","Gain 15 temporary HP and a climbing speed matching your speed. The spell ends if you have no temporary HP remaining. With a Magic action, make a ranged spell attack against a creature within 50 feet. A hit deals 1d6 force damage and poisons it until your next turn begins; it is incapacitated while poisoned by this effect. Each slot level above 3 adds 5 temporary HP and 1d6 damage."],["Aura of Vitality",3,"Action","Self","When the aura appears and at the start of each of your turns while it persists, choose one creature within the 30-foot emanation (including yourself) to regain 2d6 HP."]);
+window.TherosCharacters.Celery.features.find(f=>f[0]==='Circle of the Moon Spells')[2]='You can cast Starry Wisp, Cure Wounds, Moonbeam, Aura of Vitality and Conjure Animals while Wild Shaped.';
