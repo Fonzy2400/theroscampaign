@@ -166,3 +166,5 @@ Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM
 - Shatter Minds deals half psychic damage on a successful Wisdom save.
 
 - Shortened Xenagos Prism description by removing redundant charge explanation.
+
+- Consolidated Feed Souls and Shatter Minds into the Xenagos Prism dropdown; reaction cost retained.
