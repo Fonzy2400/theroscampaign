@@ -164,3 +164,5 @@ Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM
 - Added Lrac's Xenagos Prism and Feed Souls reaction. Soul acceptance and charge tracked manually. No Firebase changes.
 
 - Shatter Minds deals half psychic damage on a successful Wisdom save.
+
+- Shortened Xenagos Prism description by removing redundant charge explanation.
