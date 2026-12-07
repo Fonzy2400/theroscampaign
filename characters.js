@@ -549,3 +549,25 @@ window.TherosCharacters.Ecosynth.piety=[{deity:"Nylea",score:3,blessings:[{name:
 window.TherosCharacters.Ecosynth.features=window.TherosCharacters.Ecosynth.features.filter(f=>f[0]!=="Nylea’s blessing");
 window.TherosCharacters.Ecosynth.spells.find(s=>s[0]==="Hunter's Mark")[4]+=" Nylea's Devotee: three free castings per long rest using Wisdom.";
 window.therosAppendPiety=function(parent,character){const d=document.createElement('details'),s=document.createElement('summary');s.textContent='Piety';d.append(s);for(const god of character?.piety||[]){for(const blessing of god.blessings||[]){const b=document.createElement('details'),h=document.createElement('summary'),p=document.createElement('p');h.textContent=blessing.name+(Number.isFinite(god.score)?' (Piety '+god.score+')':'');p.textContent=blessing.description;b.append(h,p);d.append(b)}}if(d.children.length===1){const p=document.createElement('p');p.textContent='No piety blessings recorded.';d.append(p)}parent.append(d)};
+
+/* Piety audit: confirmed individual awards and explicitly confirmed shared awards.
+   Attendance-dependent awards remain provisional until roster reconciliation. */
+window.TherosPietyAudit = {
+ Ecosynth: {Nylea:10,Ephara:3,Phenax:2,Klothys:3,Erebos:0,Iroas:1,Xenagos:1,Kruphix:1,Karametra:1},
+ Vida: {Karametra:10,Ephara:3,Phenax:2,Kruphix:3,Iroas:1,Erebos:-1}
+};
+(function(){
+ const c=window.TherosCharacters;
+ const add=(ch,name,level,type,range,description)=>{const existing=ch.spells.find(s=>s[0]===name);if(existing)existing[4]+=" "+description;else ch.spells.push([name,level,type,range,description]);};
+ const boon=(name,description)=>({name,description});
+ for(const [name,scores] of Object.entries(window.TherosPietyAudit)){
+  const ch=c[name];ch.piety=Object.entries(scores).map(([deity,score])=>({deity,score,blessings:[]}));
+  const grant=(deity,threshold,title,description)=>{const g=ch.piety.find(x=>x.deity===deity);if(g&&g.score>=threshold){g.blessings.push(boon(title,description));return true;}return false;};
+  if(grant("Ephara",3,"Ephara's Devotee","Cast Comprehend Languages once per long rest without material components; Intelligence."))add(ch,"Comprehend Languages",1,"Action","Self","Piety: one free casting per long rest, Intelligence; understand literal spoken and written language for 1 hour.");
+  if(grant("Kruphix",3,"Kruphix's Devotee","Cast Detect Magic once per long rest; learn Mage Hand. Intelligence.")){add(ch,"Detect Magic",1,"Action","Self","Piety: one free casting per long rest, Intelligence; concentration up to 10 minutes, sense magic within 30 ft.");add(ch,"Mage Hand",0,"Action","30 ft.","Kruphix also grants this cantrip using Intelligence.");}
+  if(grant("Karametra",3,"Karametra's Devotee","Bonus action: +1 AC for 1 minute, once per long rest.")){ch.features=ch.features.filter(f=>f[0]!=="Karametra's blessing");ch.features.push(["Karametra's Devotee","Bonus action","+1 AC for 1 minute; once per long rest."]);}
+  if(grant("Karametra",10,"Karametra's Votary","Cast Create Food and Water once per long rest using Wisdom; advantage on saves against being poisoned."))add(ch,"Create Food and Water",3,"Action","30 ft.","Piety: once per long rest using Wisdom; create 45 pounds of food and 30 gallons of water.");
+  grant("Nylea",3,"Nylea's Devotee","Hunter's Mark: three free castings per long rest using Wisdom.");
+  if(grant("Nylea",10,"Nylea's Votary","Speak with Animals: three free castings per long rest using Wisdom; advantage on saves against being poisoned."))add(ch,"Speak with Animals",1,"Action","Self","Nylea's Votary: three free castings per long rest using Wisdom.");
+ }
+})();
