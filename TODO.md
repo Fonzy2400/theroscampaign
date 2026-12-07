@@ -68,3 +68,5 @@ Interactive battle maps and token movement; continue physical maps.
 - Verify missing full spell records and imported spell text; never add duplicate summary/full dropdowns.
 
 - Aristos implemented; browser test pending.
+
+- Cucumber implemented; verify expertise and browser rendering.

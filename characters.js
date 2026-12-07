@@ -879,3 +879,255 @@ window.TherosCharacters.Aristos={
   ]
 };
 window.TherosPietyAudit.Aristos={"Ephara":7,"Phenax":4,"Iroas":1,"Kruphix":1,"Klothys":1,"Karametra":1,"Xenagos":1,"Erebos":-1};
+
+window.TherosCharacters.Cucumber={
+  "name": "Cucumber Bananaboat",
+  "level": 5,
+  "species": "Halfling",
+  "class": "Rogue — Soulknife",
+  "background": "Wayfarer",
+  "deity": "Phenax",
+  "xp": 1300,
+  "ac": 15,
+  "maxHP": 37,
+  "speed": 30,
+  "proficiency": 3,
+  "spellDC": 13,
+  "spellAttack": 5,
+  "abilities": [
+    [
+      "STR",
+      10
+    ],
+    [
+      "DEX",
+      20
+    ],
+    [
+      "CON",
+      16
+    ],
+    [
+      "INT",
+      12
+    ],
+    [
+      "WIS",
+      12
+    ],
+    [
+      "CHA",
+      14
+    ]
+  ],
+  "saveProficiencies": [
+    "DEX",
+    "INT"
+  ],
+  "skillProficiencies": [
+    "Sleight of Hand",
+    "Stealth",
+    "Insight",
+    "Persuasion"
+  ],
+  "expertise": [
+    "Sleight of Hand",
+    "Stealth"
+  ],
+  "slots": [],
+  "features": [
+    [
+      "Cunning Action",
+      "Bonus action",
+      "Dash, Disengage or Hide."
+    ],
+    [
+      "Steady Aim",
+      "Bonus action",
+      "If you have not moved this turn, gain advantage on your next attack roll this turn; your speed becomes 0 until the turn ends."
+    ],
+    [
+      "Psychic Whispers",
+      "Action",
+      "Choose up to three creatures you can see and roll a Psionic Energy Die. For that many hours, you and the chosen creatures can communicate telepathically within 1 mile. First use after a long rest is free; subsequent uses expend the die."
+    ],
+    [
+      "Recover Psionic Energy Die",
+      "Bonus action",
+      "Recover one expended Psionic Energy Die; once per short or long rest."
+    ],
+    [
+      "Uncanny Dodge",
+      "Reaction",
+      "When an attacker you can see hits you with an attack roll, halve the attack's damage against you."
+    ],
+    [
+      "Sneak Attack",
+      "Other combat ability",
+      "Once per turn, deal an extra 3d6 damage of the weapon's damage type on a hit with a finesse or ranged weapon if you have advantage, or an ally of yours is within 5 feet of the target and not incapacitated, and you do not have disadvantage."
+    ],
+    [
+      "Cunning Strike",
+      "Other combat ability",
+      "When dealing Sneak Attack, forgo 1d6 to apply one effect: Poison (Constitution save or poisoned for 1 minute, repeat save at end of each turn; requires poisoner's kit on your person); Trip (Large or smaller target, Dexterity save or prone); Withdraw (move up to half your speed without provoking opportunity attacks). Save DC 16."
+    ],
+    [
+      "Psi-Bolstered Knack",
+      "Other combat ability",
+      "After failing an ability check using a proficient skill or tool, roll a d8 and add it to the check. Expend the die only if the check succeeds."
+    ],
+    [
+      "Lucky",
+      "Other combat ability",
+      "Three luck points per long rest. Spend one to gain advantage on a D20 Test or impose disadvantage on an attack roll against you."
+    ],
+    [
+      "Halfling Luck",
+      "Other combat ability",
+      "When you roll a 1 on a D20 Test, reroll and use the new result."
+    ],
+    [
+      "Brave",
+      "Other combat ability",
+      "Advantage on saving throws to avoid or end the Frightened condition."
+    ],
+    [
+      "Halfling Nimbleness",
+      "Other combat ability",
+      "Move through the space of a creature larger than you; cannot stop there."
+    ],
+    [
+      "Naturally Stealthy",
+      "Other combat ability",
+      "You can Hide even when obscured only by a creature at least one size larger than you."
+    ]
+  ],
+  "spells": [
+    [
+      "Disguise Self",
+      1,
+      "Action",
+      "Self",
+      "Change appearance for 1 hour."
+    ],
+    [
+      "Nondetection",
+      3,
+      "Action",
+      "Touch",
+      "Protect a target from divination magic for 8 hours."
+    ],
+    [
+      "Comprehend Languages",
+      1,
+      "Action",
+      "Self",
+      "Understand literal spoken and written language."
+    ]
+  ],
+  "attacks": [
+    [
+      "Psychic Blade",
+      "Action",
+      "+8 to hit; 1d6+5 psychic. Finesse, thrown (60 ft., no long range), Vex mastery. Blade vanishes after hit or miss."
+    ],
+    [
+      "Psychic Blade — second attack",
+      "Bonus action",
+      "After attacking with a Psychic Blade on your turn, manifest a second blade if your other hand is free. +8 to hit, 1d4+5 psychic; Vex."
+    ],
+    [
+      "Scimitar",
+      "Action",
+      "+8 to hit; 1d6+5 slashing. Finesse, light, Nick mastery."
+    ],
+    [
+      "Dagger",
+      "Action",
+      "+8 to hit; 1d4+5 piercing. Finesse, light, thrown (20/60 ft.), Nick mastery. Nick allows the Light property's extra attack as part of the Attack action once per turn."
+    ],
+    [
+      "Shortbow",
+      "Action",
+      "+8 to hit; 1d6+5 piercing; ammunition (80/320 ft.), two-handed."
+    ],
+    [
+      "Opportunity Attack",
+      "Reaction",
+      "When a creature you can see leaves your reach using its movement, action, bonus action or reaction, make one melee attack before it leaves. You can manifest a Psychic Blade for this attack (+8, 1d6+5 psychic)."
+    ]
+  ],
+  "equipment": [
+    "Leather armor",
+    "Two daggers",
+    "Scimitar",
+    "Shortbow",
+    "20 arrows",
+    "Quiver",
+    "Thieves’ tools",
+    "Burglar’s pack",
+    "Potion",
+    "Gaming kit",
+    "Very wet book",
+    "Astral plane charge",
+    "Sealed letter",
+    "Spectacles",
+    "Alamode letter",
+    "Important papers",
+    "Ritual dagger",
+    "460 GP, 9 SP"
+  ],
+  "notes": "Scrappy little guy with white hair, brown cargo pants, crop top and satchel. Languages: Common, Halfling, Thieves’ Cant, Celestial.",
+  "piety": [
+    {
+      "deity": "Phenax",
+      "score": 10,
+      "blessings": [
+        {
+          "name": "Phenax's Devotee",
+          "description": "Cast Disguise Self twice per long rest without a spell slot using Charisma. Your shadow retains your original appearance."
+        },
+        {
+          "name": "Phenax's Votary",
+          "description": "Cast Nondetection once per long rest without material components using Charisma."
+        }
+      ]
+    },
+    {
+      "deity": "Ephara",
+      "score": 3,
+      "blessings": [
+        {
+          "name": "Ephara's Devotee",
+          "description": "Cast Comprehend Languages once per long rest without material components using Intelligence."
+        }
+      ]
+    },
+    {
+      "deity": "Karametra",
+      "score": 2,
+      "blessings": []
+    },
+    {
+      "deity": "Kruphix",
+      "score": 2,
+      "blessings": []
+    },
+    {
+      "deity": "Mogis",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Iroas",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Erebos",
+      "score": -1,
+      "blessings": []
+    }
+  ]
+};
+window.TherosPietyAudit.Cucumber={"Phenax":10,"Ephara":3,"Karametra":2,"Kruphix":2,"Mogis":1,"Iroas":1,"Erebos":-1};
