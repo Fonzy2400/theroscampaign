@@ -78,3 +78,5 @@ Interactive battle maps and token movement; continue physical maps.
 - Verify Shr'k live; select additional Primal Knowledge skill and third weapon mastery.
 
 - Verify Gerry live; confirm Fighting Style, origin feat and preparation choices; expand non-SRD Paladin spell coverage.
+
+- Publish updated firestore.rules.txt; live-test owner/DM resource and status permissions, clear/remove cleanup and mobile layout. Rules not deployed by GitHub.

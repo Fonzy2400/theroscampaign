@@ -140,3 +140,5 @@ DM combat reference now includes every initiative entry, including player-owned 
 Added Shr'k Berserker Barbarian, confirmed STR 16, AC 13, speed 40; piety spells and shared combat menus. Player-facing ruby ring remains unidentified.
 
 Added Gerry Oath of Glory; preparation reference separate from always-prepared and granted magic, no automatic preparation tracking.
+
+Encounter-only initiative row details: manual resource counters (private DM/owner) and public statuses for every combatant. Paper authoritative. No sheet sync or auto expenditure. New rules must be published in Firebase console before use. TV unchanged.

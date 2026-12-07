@@ -64,6 +64,17 @@ service cloud.firestore {
         (!('deathCount' in request.resource.data) || (request.resource.data.deathCount is int && request.resource.data.deathCount >= 0 && request.resource.data.deathCount <= 1000 && (request.resource.data.hp == 0 || request.resource.data.deathCount == 0))) &&
         validHP(request.resource.data.hp)
       );
+      allow update: if ownsCreature(entryId) &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['statuses']) &&
+        request.resource.data.statuses is list && request.resource.data.statuses.size() <= 40;
+      allow delete: if isDM();
+    }
+    match /encounterResources/{entryId} {
+      allow read: if isDM() || ownsCreature(entryId);
+      allow create, update: if (isDM() || ownsCreature(entryId)) &&
+        exists(/databases/$(database)/documents/initiative/$(entryId)) &&
+        request.resource.data.keys().hasOnly(['values']) &&
+        request.resource.data.values is map && request.resource.data.values.size() <= 40;
       allow delete: if isDM();
     }
     match /privateInitiative/{entryId} {
