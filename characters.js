@@ -131,7 +131,7 @@ window.TherosCharacters = {
         0,
         "Action",
         "120 ft.",
-        "Ranged spell attack; 2d8 chosen elemental damage; maximum dice can generate extra dice, limited by Charisma modifier."
+        "Ranged spell attack; 2d8 acid, cold, fire, lightning, poison, psychic or thunder. For each 8 rolled, roll another d8 and add it; extra dice capped by spellcasting ability modifier."
       ],
       [
         "Ray of Frost",
@@ -173,7 +173,7 @@ window.TherosCharacters = {
         1,
         "Action",
         "90 ft.",
-        "Ranged spell attack; 3d8 chosen elemental damage; matching dice can cause the orb to leap to another target."
+        "Ranged spell attack; 3d8 acid, cold, fire, lightning, poison or thunder. If at least two damage dice match, the orb can leap to a different target within 30 feet; make a new attack and damage roll. A creature can be targeted only once per casting. Maximum leaps equal slot level; +1d8 per higher slot."
       ],
       [
         "Spellfire Flare",
@@ -201,14 +201,14 @@ window.TherosCharacters = {
         1,
         "Reaction",
         "60 ft.",
-        "When creatures fall, slow up to five falling creatures for up to 1 minute."
+        "Reaction when you or a creature within 60 feet falls. Up to five falling creatures descend at 60 feet per round for up to 1 minute; if they land before the spell ends, they take no falling damage and land on their feet."
       ],
       [
         "Scorching Ray",
         2,
         "Action",
         "120 ft.",
-        "Three ranged spell attacks, each dealing 2d6 fire on a hit."
+        "Three rays; make a separate ranged spell attack for each, dealing 2d6 fire on a hit. Rays may target one or several creatures. One additional ray per higher slot."
       ],
       [
         "Alter Self",
@@ -222,35 +222,35 @@ window.TherosCharacters = {
         2,
         "Bonus action",
         "Touch",
-        "Concentration up to 1 minute; grant a creature a breath attack: 15-foot cone, Dexterity save, 3d6 chosen elemental damage, half on success."
+        "Concentration up to 1 minute. Touch a willing creature; choose acid, cold, fire, lightning or poison. Until the spell ends, it can use a Magic action to exhale a 15-foot cone; Dexterity save for 3d6 chosen damage, half on success. +1d6 per higher slot."
       ],
       [
         "Fireball",
         3,
         "Action",
         "150 ft.",
-        "20-foot-radius sphere; Dexterity save, 8d6 fire, half on success."
+        "20-foot-radius sphere; Dexterity save, 8d6 fire, half on success. Ignites flammable objects not worn or carried. +1d6 per higher slot."
       ],
       [
         "Counterspell",
         3,
         "Reaction",
         "60 ft.",
-        "React to visible spellcasting within 60 feet; target makes a Constitution save or its spell fails. Spell slot is not expended if interrupted."
+        "Reaction when you see a creature within 60 feet casting a spell with verbal, somatic or material components. Caster makes a Constitution save; on failure the spell dissipates, its casting action is wasted, and any spell slot used is not expended."
       ],
       [
         "Fear",
         3,
         "Action",
         "Self (30-ft. cone)",
-        "30-foot cone; Wisdom save or drop held items and become frightened; concentration up to 1 minute."
+        "Concentration up to 1 minute. Creatures in a 30-foot cone make Wisdom saves or drop held items and become frightened. While frightened, a creature must Dash away by the safest route unless nowhere to move. If it ends its turn where it cannot see you, it repeats the save, ending the effect on success."
       ],
       [
         "Fly",
         3,
         "Action",
         "Touch",
-        "Touch a willing creature; grant 60-foot fly speed for up to 10 minutes, concentration."
+        "Concentration up to 10 minutes. Touch a willing creature; it gains a 60-foot fly speed and can hover. When the spell ends it falls if still aloft unless it can stop the fall. One additional target per higher slot."
       ]
     ],
     "equipment": [
@@ -403,14 +403,14 @@ window.TherosCharacters.Ecosynth = {
       0,
       "Action",
       "60 ft.",
-      "Ranged spell attack; 2d8 radiant; target sheds dim light and cannot benefit from invisibility until your next turn."
+      "Ranged spell attack; 2d8 radiant. Until the end of your next turn, target sheds dim light in a 10-foot radius and cannot benefit from invisibility."
     ],
     [
       "Guidance",
       0,
       "Action",
       "Touch",
-      "Concentration up to 1 minute; choose a skill; target adds 1d4 to checks using it."
+      "Concentration up to 1 minute. Touch a willing creature and choose a skill; it adds 1d4 to ability checks using that skill until the spell ends."
     ],
     [
       "Message",
@@ -431,7 +431,7 @@ window.TherosCharacters.Ecosynth = {
       1,
       "Action",
       "Self",
-      "Ritual; communicate with beasts for 10 minutes. Notes record two free casts; ancestry and current capacity unconfirmed."
+      "Ritual; communicate with beasts for 10 minutes. Ancestry-based free casts remain unconfirmed."
     ],
     [
       "Cure Wounds",
@@ -445,7 +445,7 @@ window.TherosCharacters.Ecosynth = {
       1,
       "Action",
       "60 ft.",
-      "Ranged spell attack for 1d10 piercing; target and creatures within 5 ft. make Dexterity saves or take 2d6 cold."
+      "Ranged spell attack for 1d10 piercing. Hit or miss, the shard explodes; target and each creature within 5 feet make a Dexterity save or take 2d6 cold damage. +1d6 cold per higher slot."
     ],
     [
       "Healing Word",
@@ -459,7 +459,7 @@ window.TherosCharacters.Ecosynth = {
       1,
       "Action",
       "60 ft.",
-      "Concentration up to 1 minute; creatures in a 5-ft. radius make Wisdom saves; failure incapacitates, a second failed save makes them unconscious."
+      "Concentration up to 1 minute. Each creature in a 5-foot-radius sphere makes a Wisdom save or is incapacitated until the end of its next turn, when it repeats the save. On a second failure it is unconscious for the duration. Ends for a creature if it takes damage or someone within 5 feet uses an action to wake it. Creatures immune to exhaustion or charmed automatically succeed."
     ],
     [
       "Hunter's Mark",
@@ -473,14 +473,14 @@ window.TherosCharacters.Ecosynth = {
       2,
       "Action",
       "120 ft.",
-      "Concentration up to 1 minute; 5-ft. radius cylinder, Constitution save for 2d10 radiant, half on success; move beam up to 60 ft. with an action."
+      "Concentration up to 1 minute. 5-foot-radius, 40-foot-high cylinder of dim light. When the cylinder appears, enters a creature's space, or a creature enters it or ends its turn there, Constitution save for 2d10 radiant, half on success (once per turn). Shapechangers have disadvantage and revert on failure. Move the beam up to 60 feet with a Magic action. +1d10 per higher slot."
     ],
     [
       "Spike Growth",
       2,
       "Action",
       "150 ft.",
-      "Concentration up to 10 minutes; 20-ft. radius difficult terrain; 2d4 piercing per 5 ft. traveled."
+      "Concentration up to 10 minutes. 20-foot-radius ground area becomes difficult terrain; creatures take 2d4 piercing per 5 feet traveled into or within it. Camouflaged terrain; creatures that did not see the casting must succeed on a Wisdom (Perception) check against your spell save DC to recognize it before entering."
     ],
     [
       "Summon Beast",
@@ -501,14 +501,14 @@ window.TherosCharacters.Ecosynth = {
       3,
       "Action",
       "120 ft.",
-      "Concentration up to 10 minutes; Dexterity save for 3d10 lightning, half on success; repeat bolt with action."
+      "Concentration up to 10 minutes. Create a storm cloud 10 feet tall with a 60-foot radius, centered on a visible point within range directly above you. Choose a visible point beneath the cloud; each creature within 5 feet makes a Dexterity save, taking 3d10 lightning damage on failure or half on success. On later turns, use an action to strike again. Existing outdoor storm adds 1d10 damage. Each higher slot adds 1d10."
     ],
     [
       "Plant Growth",
       3,
       "Action",
       "150 ft.",
-      "Choose plants in 100-ft. radius; movement costs 4 ft. per foot. Alternative 8-hour enrichment casting."
+      "Instantaneous action: normal plants in a 100-foot radius become thick and overgrown; movement costs 4 feet per foot traveled. You may exclude areas. Alternatively cast for 8 hours to enrich plants within half a mile for one year, doubling harvested food."
     ]
   ],
   "equipment": [
