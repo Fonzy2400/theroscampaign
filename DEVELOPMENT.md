@@ -160,3 +160,5 @@ Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM
 - Render Protection of the Mother flavor text in italics on sheet and combat menu.
 
 - DM runtime rename button preserves initiative IDs and private creature references; public names update live. No Firebase changes.
+
+- Added Lrac's Xenagos Prism and Feed Souls reaction. Soul acceptance and charge tracked manually. No Firebase changes.
