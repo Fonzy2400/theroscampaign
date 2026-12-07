@@ -560,8 +560,8 @@ window.TherosPietyAudit = {"Ecosynth":{"Nylea":10,"Iroas":1,"Ephara":4,"Klothys"
  for(const [name,scores] of Object.entries(window.TherosPietyAudit)){
   const ch=c[name];ch.piety=Object.entries(scores).map(([deity,score])=>({deity,score,blessings:[]}));
   const grant=(deity,threshold,title,description)=>{const g=ch.piety.find(x=>x.deity===deity);if(g&&g.score>=threshold){g.blessings.push(boon(title,description));return true;}return false;};
-  if(grant("Ephara",3,"Ephara's Devotee","Cast Comprehend Languages once per long rest without material components; Intelligence."))add(ch,"Comprehend Languages",1,"Action","Self","Piety: one free casting per long rest, Intelligence; understand literal spoken and written language for 1 hour.");
-  if(grant("Kruphix",3,"Kruphix's Devotee","Cast Detect Magic once per long rest; learn Mage Hand. Intelligence.")){add(ch,"Detect Magic",1,"Action","Self","Piety: one free casting per long rest, Intelligence; concentration up to 10 minutes, sense magic within 30 ft.");add(ch,"Mage Hand",0,"Action","30 ft.","Kruphix also grants this cantrip using Intelligence.");}
+  if(grant("Ephara",3,"Ephara's Devotee","Cast Comprehend Languages without material components a number of times equal to your Intelligence modifier (minimum one) per long rest; Intelligence."))add(ch,"Comprehend Languages",1,"Action","Self","Piety: free castings equal to Intelligence modifier (minimum one) per long rest; understand literal spoken and written language for 1 hour.");
+  if(grant("Kruphix",3,"Kruphix's Devotee","Cast Detect Magic a number of times equal to your Intelligence modifier (minimum one) per long rest; learn Mage Hand. Intelligence.")){add(ch,"Detect Magic",1,"Action","Self","Piety: free castings equal to Intelligence modifier (minimum one) per long rest; concentration up to 10 minutes, sense magic within 30 ft.");add(ch,"Mage Hand",0,"Action","30 ft.","Kruphix also grants this cantrip using Intelligence.");}
   if(grant("Karametra",3,"Karametra's Devotee","Bonus action: +1 AC for 1 minute, once per long rest.")){ch.features=ch.features.filter(f=>f[0]!=="Karametra's blessing");ch.features.push(["Karametra's Devotee","Bonus action","+1 AC for 1 minute; once per long rest."]);}
   if(grant("Karametra",10,"Karametra's Votary","Cast Create Food and Water once per long rest using Wisdom; advantage on saves against being poisoned."))add(ch,"Create Food and Water",3,"Action","30 ft.","Piety: once per long rest using Wisdom; create 45 pounds of food and 30 gallons of water.");
   grant("Nylea",3,"Nylea's Devotee","Hunter's Mark: three free castings per long rest using Wisdom.");
@@ -584,5 +584,18 @@ window.therosAppendPiety=function(parent,character){
  parent.append(outer);
 };
 (function(){for(const ch of [window.TherosCharacters.Ecosynth,window.TherosCharacters.Vida]){
- const god=ch.piety.find(g=>g.deity==='Phenax');if(god?.score>=3){god.blessings.push({name:"Phenax's Devotee",description:"Cast Disguise Self without a spell slot a number of times equal to your Charisma modifier (minimum one) per long rest; Charisma."});ch.spells.push(["Disguise Self",1,"Action","Self","Phenax: free casts equal to Charisma modifier (minimum one) per long rest; change your apparent appearance for 1 hour."]);}
+ const god=ch.piety.find(g=>g.deity==='Phenax');if(god?.score>=3){god.blessings.push({name:"Phenax's Devotee",description:"Cast Disguise Self without a spell slot a number of times equal to your Charisma modifier (minimum one) per long rest; Charisma. Your shadow retains your original appearance."});ch.spells.push(["Disguise Self",1,"Action","Self","Phenax: free casts equal to Charisma modifier (minimum one) per long rest; change your apparent appearance for 1 hour; your shadow retains your original appearance."]);}
 }})();
+
+(function(){
+ for(const ch of Object.values(window.TherosCharacters)){
+  const god=ch.piety?.find(g=>g.deity==='Klothys');
+  if(!god||god.score<3)continue;
+  const wis=ch.abilities.find(a=>a[0]==='WIS')[1],mod=Math.floor((wis-10)/2),uses=Math.max(1,mod);
+  const description="Cast Command without a spell slot "+uses+" times per long rest using Wisdom (save DC "+(8+ch.proficiency+mod)+").";
+  god.blessings.push({name:"Klothys's Devotee",description});
+  const spell=ch.spells.find(s=>s[0]==='Command');
+  if(spell)spell[4]+=" "+description;
+  else ch.spells.push(["Command",1,"Action","60 ft.","Target makes a Wisdom save or follows a one-word command on its next turn. "+description]);
+ }
+})();
