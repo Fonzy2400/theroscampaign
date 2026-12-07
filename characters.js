@@ -530,16 +530,6 @@ window.TherosCharacters.Ecosynth = {
       "Opportunity Attack",
       "Reaction",
       "When a creature you can see leaves your reach using its movement, action, bonus action or reaction, make one melee attack."
-    ],
-    [
-      "Call Lightning — repeat bolt",
-      "Action",
-      "While concentrating, call another bolt; Dexterity save, 3d10 lightning, half on success."
-    ],
-    [
-      "Moonbeam — move",
-      "Action",
-      "While concentrating, move the beam up to 60 ft."
     ]
   ],
   "notes": "Neutral; bonded to Nessian Woods. Three feet tall, vine-like hair, large brown hat, large hands and long fingernails, animal-skin clothes; speaks loudly. AC 13 retained from sheet despite leather and shield discrepancy. Spell DC and attack corrected by DM. Forest ancestry, Primal Order, feat, languages, prepared spell status, Lightning Bolt and blessing details pending. Recorded forms: Giant Frog, Poisonous Snake, Mule, Mastiff, Crab, Arctic Fox. No current HP or resource values stored. Rules summaries provisional."
