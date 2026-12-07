@@ -2944,3 +2944,5 @@ window.TherosCharacters.Lrac={
   ]
 };
 window.TherosPietyAudit.Lrac={"Heliod":8,"Xenagos":9,"Phenax":6,"Ephara":3,"Mogis":3,"Kruphix":2,"Iroas":1,"Karametra":1,"Klothys":1,"Nylea":1,"Erebos":0};
+
+window.TherosCharacters.Celery.features.push(["Protection of the Mother","Action","Once per long rest, if your current HP is below one third of your maximum HP, petition the Brood for aid. Summon one Phase Spider or two Giant Spiders in unoccupied spaces within 60 feet. The spiders roll their own initiatives and follow simple commands on their turns. If no command is given, they act in what they deem the summoner's best interest.\n\nSilken threads do not so easily break."]);
