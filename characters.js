@@ -575,8 +575,8 @@ window.therosAppendPiety=function(parent,character){
  const outer=make('details');outer.append(make('summary','Piety'));
  for(const god of character?.piety||[]){
   if(!god.blessings?.length)continue;
-  const group=make('details');group.append(make('summary',god.deity),make('p','Piety '+god.score));
-  for(const blessing of god.blessings){const b=make('details');b.append(make('summary',blessing.name),make('p',blessing.description));group.append(b);}
+  const group=make('details');group.append(make('summary',god.deity+' — '+god.score+' Piety'));
+  for(const blessing of god.blessings){const b=make('div');b.style.padding='8px 12px';b.append(make('strong',blessing.name),make('p',blessing.description));group.append(b);}
   if(!god.blessings?.length)group.append(make('p','No unlocked blessings; first threshold is 3 piety.'));
   outer.append(group);
  }
