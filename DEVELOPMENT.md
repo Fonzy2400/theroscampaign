@@ -158,3 +158,5 @@ Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM
 - Celery: Protection of the Mother is an Action with one manual encounter use. No Firebase changes.
 
 - Render Protection of the Mother flavor text in italics on sheet and combat menu.
+
+- DM runtime rename button preserves initiative IDs and private creature references; public names update live. No Firebase changes.
