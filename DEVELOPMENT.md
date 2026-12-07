@@ -150,3 +150,5 @@ Billiam NPC sheet, NPC directory and DM combat picker with encounter pools. Lega
 Billiam gains Obol of Renewal, bonus action once daily to restore any expended spell slot; manual encounter counter appended without changing existing indices. No Firebase changes.
 
 Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM-only resource pools keyed by creature ID. Public creature library; no Firebase changes.
+
+- Added Lrac sheet, combat reference and encounter counters; piety from campaign ledger. No Firebase changes.

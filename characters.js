@@ -2425,3 +2425,522 @@ window.TherosCharacters.Billiam={
 window.TherosPietyAudit.Billiam={Erebos:8,Phenax:4,Ephara:1,Iroas:1};
 
 window.TherosCharacters.Billiam.features.push(["Obol of Renewal","Bonus action","Once per day, restore one expended spell slot of any level."]);window.TherosCharacters.Billiam.equipment.push("Obol of Renewal — magic item");
+
+window.TherosCharacters.Lrac={
+  "name": "L'rac Ah'pla",
+  "level": 5,
+  "species": "Human",
+  "class": "Paladin — Oathbreaker",
+  "background": "Haunted One",
+  "deity": "Heliod",
+  "xp": 900,
+  "ac": 17,
+  "maxHP": 46,
+  "speed": 30,
+  "proficiency": 3,
+  "spellDC": 16,
+  "spellAttack": 8,
+  "abilities": [
+    [
+      "STR",
+      18
+    ],
+    [
+      "DEX",
+      11
+    ],
+    [
+      "CON",
+      14
+    ],
+    [
+      "INT",
+      11
+    ],
+    [
+      "WIS",
+      10
+    ],
+    [
+      "CHA",
+      20
+    ]
+  ],
+  "saveProficiencies": [
+    "WIS",
+    "CHA"
+  ],
+  "skillProficiencies": [
+    "Arcana",
+    "Athletics",
+    "Investigation",
+    "Religion",
+    "Intimidation",
+    "Persuasion",
+    "Perception",
+    "Survival"
+  ],
+  "expertise": [],
+  "slots": [
+    4,
+    2
+  ],
+  "spells": [
+    [
+      "Divine Smite",
+      1,
+      "Bonus action",
+      "Self\nComponent: V",
+      "The target takes an extra 2d8 Radiant damage from \nthe attack. The damage increases by 1d8 if the tar-\nget is a Fiend or an Undead.\n\t Using a Higher-Level Spell Slot. The damage in-\ncreases by 1d8 for each spell slot level above 1."
+    ],
+    [
+      "Find Steed",
+      2,
+      "Action",
+      "30 feet\nComponent: V, S",
+      "You summon an otherworldly being that appears as \na loyal steed in an unoccupied space of your choice \nwithin range. This creature uses the Otherworldly \nSteed stat block. If you already have a steed from \nthis spell, the steed is replaced by the new one.\n\t The steed resembles a Large, rideable animal of \nyour choice, such as a horse, a camel, a dire wolf, \nor an elk. Whenever you cast the spell, choose the \nsteed’s creature type-Celestial, Fey, or Fiend-\nwhich determines certain traits in the stat block.\n\t Combat. The steed is an ally to you and your al-\nlies. In combat, it shares your Initiative count, and \nit functions as a controlled mount while you ride it \n(as defined in the rules on mounted combat). If you \nhave the Incapacitated condition, the steed takes \nits turn immediately after yours and acts inde-\npendently, focusing on protecting you.\n\t Disappearance of the Steed. The steed disap-\npears if it drops to 0 Hit Points or if you die. When \nit disappears, it leaves behind anything it was \nwearing or carrying. If you cast this spell again, you \ndecide whether you summon the steed that disap-\npeared or a different one.\n\t Using a Higher-Level Spell Slot. Use the spell \nslot’s level for the spell’s level in the stat block.\n\nface a choice of paths along the way there, you know \nwhich path is the most direct."
+    ],
+    [
+      "Bless",
+      1,
+      "Action",
+      "30 feet",
+      "You bless up to three creatures within range. When-\never a target makes an attack roll or a saving throw \nbefore the spell ends, the target adds 1d4 to the at-\ntack roll or save.\n\t Using a Higher-Level Spell Slot. You can target \none additional creature for each spell slot level \nabove 1."
+    ],
+    [
+      "Tasha's Hideous Laughter",
+      1,
+      "Action",
+      "30 feet",
+      "One creature of your choice that you can see within \nrange makes a Wisdom saving throw. On a failed \nsave, it has the Prone and Incapacitated conditions \nfor the duration. During that time, it laughs uncon-\ntrollably if it’s capable of laughter, and it can’t end \nthe Prone condition on itself.\n\t At the end of each of its turns and each time it \ntakes damage, it makes another Wisdom saving \nthrow. The target has Advantage on the save if the \nsave is triggered by damage. On a successful save, \nthe spell ends.\n\t Using a Higher-Level Spell Slot. You can target \none additional creature for each spell slot level \nabove 1."
+    ],
+    [
+      "Hellish Rebuke",
+      1,
+      "Reaction",
+      "60 feet",
+      "The creature that damaged you is momentarily sur-\nrounded by green flames. It makes a Dexterity sav-\ning throw, taking 2d10 Fire damage on a failed save \nor half as much damage on a successful one.\n\t Using a Higher-Level Spell Slot. The damage in-\ncreases by 1d10 for each spell slot level above 1."
+    ],
+    [
+      "Witch Bolt",
+      1,
+      "Action",
+      "60 feet",
+      "Ranged spell attack for 2d12 lightning; bonus action on subsequent turns for 1d12 automatically, even if initial attack missed. Concentration 1 minute; ends outside range or total cover."
+    ],
+    [
+      "Crown of Madness",
+      2,
+      "Action",
+      "120 feet",
+      "Humanoid Wisdom save or charmed; must attack another creature you choose before moving if possible. Use action each subsequent turn to maintain; repeat save at end of turn. Concentration 1 minute."
+    ],
+    [
+      "Darkness",
+      2,
+      "Action",
+      "60 feet",
+      "For the duration, magical Darkness spreads from a \npoint within range and fills a 15-foot-radius Sphere. \nDarkvision can’t see through it, and nonmagical \nlight can’t illuminate it.\n\t Alternatively, you cast the spell on an object that \nisn’t being worn or carried, causing the Darkness \nto fill a 15-foot Emanation originating from that \nobject. Covering that object with something opaque, \nsuch as a bowl or helm, blocks the Darkness.\n\t If any of this spell’s area overlaps with an area of \nBright Light or Dim Light created by a spell of level \n2 or lower, that other spell is dispelled."
+    ],
+    [
+      "Disguise Self",
+      1,
+      "Action",
+      "Self",
+      "You make yourself-including your clothing, armor, \nweapons, and other belongings on your person-\nlook different until the spell ends. You can seem \n1 foot shorter or taller and can appear heavier or \nlighter. You must adopt a form that has the same \nbasic arrangement of limbs as you have. Otherwise, \nthe extent of the illusion is up to you.\n\t The changes wrought by this spell fail to hold \nup to physical inspection. For example, if you use \nthis spell to add a hat to your outfit, objects pass \nthrough the hat, and anyone who touches it would \nfeel nothing.\n\t To discern that you are disguised, a creature must \ntake the Study action to inspect your appearance \nand succeed on an Intelligence (Investigation) check \nagainst your spell save DC."
+    ],
+    [
+      "Comprehend Languages",
+      1,
+      "Action",
+      "Self",
+      "For the duration, you understand the literal mean-\ning of any language that you hear or see signed. You \nalso understand any written language that you see, \nbut you must be touching the surface on which the \nwords are written. It takes about 1 minute to read \none page of text. This spell doesn’t decode symbols \nor secret messages."
+    ],
+    [
+      "Searing Smite",
+      1,
+      "Bonus action",
+      "Self\nComponent: V",
+      "As you hit the target, it takes an extra 1d6 Fire dam-\nage from the attack. At the start of each of its turns \nuntil the spell ends, the target takes 1d6 Fire dam-\nage and then makes a Constitution saving throw. \nOn a failed save, the spell continues. On a successful \nsave, the spell ends.\n\t Using a Higher-Level Spell Slot. All the damage \nincreases by 1d6 for each spell slot level above 1."
+    ]
+  ],
+  "preparationOptions": [
+    [
+      "Detect Evil and Good",
+      1,
+      "Action",
+      "Self",
+      "For the duration, you sense the location of any Ab-\nerration, Celestial, Elemental, Fey, Fiend, or Undead \nwithin 30 feet of yourself. You also sense whether \nthe Hallow spell is active there and, if so, where.\n\t The spell is blocked by 1 foot of stone, dirt, or \nwood; 1 inch of metal; or a thin sheet of lead."
+    ],
+    [
+      "Shield of Faith",
+      1,
+      "Bonus action",
+      "60 feet",
+      "A shimmering field surrounds a creature of your \nchoice within range, granting it a +2 bonus to AC for \nthe duration."
+    ],
+    [
+      "Thunderous Smite",
+      1,
+      "Bonus action",
+      "Self",
+      "Immediately after a melee weapon or unarmed hit, deal extra 2d6 thunder damage; Strength save or pushed 10 feet and knocked prone. Audible 300 feet; extra 1d6 per higher slot."
+    ],
+    [
+      "Wrathful Smite",
+      1,
+      "Bonus action",
+      "Self",
+      "Immediately after a melee weapon or unarmed hit, deal extra 1d6 necrotic damage; target makes a Wisdom save or is frightened until the spell ends. Repeat save at end of each turn. Concentration up to 1 minute; extra 1d6 per higher slot."
+    ],
+    [
+      "Command",
+      1,
+      "Action",
+      "60 feet",
+      "You speak a one-word command to a creature you \ncan see within range. The target must succeed on a \nWisdom saving throw or follow the command on its \nnext turn. Choose the command from these options:\nApproach. The target moves toward you by the \nshortest and most direct route, ending its turn if it \nmoves within 5 feet of you.\nDrop. The target drops whatever it is holding and \nthen ends its turn.\nFlee. The target spends its turn moving away from \nyou by the fastest available means.\nGrovel. The target has the Prone condition and then \nends its turn.\nHalt. On its turn, the target doesn’t move and takes \nno action or Bonus Action.\n\t Using a Higher-Level Spell Slot. You can affect \none additional creature for each spell slot level \nabove 1."
+    ],
+    [
+      "Compelled Duel",
+      1,
+      "Bonus action",
+      "30 ft.",
+      "Wisdom save; on failure target has disadvantage attacking others and must make a Wisdom save to move more than 30 feet away. Concentration up to 1 minute; ends under the spell's early-ending conditions."
+    ],
+    [
+      "Cure Wounds",
+      1,
+      "Action",
+      "Touch",
+      "A creature you touch regains a number of Hit Points \nequal to 2d8 plus your spellcasting ability modifier.\n\t Using a Higher-Level Spell Slot. The healing in-\ncreases by 2d8 for each spell slot level above 1."
+    ],
+    [
+      "Detect Magic",
+      1,
+      "Action",
+      "Self",
+      "For the duration, you sense the presence of magical \neffects within 30 feet of yourself. If you sense such \neffects, you can take the Magic action to see a faint \naura around any visible creature or object in the \narea that bears the magic, and if an effect was cre-\nated by a spell, you learn the spell’s school of magic.\n\t The spell is blocked by 1 foot of stone, dirt, or \nwood; 1 inch of metal; or a thin sheet of lead."
+    ],
+    [
+      "Detect Poison and Disease",
+      1,
+      "Action",
+      "Self",
+      "For the duration, you sense the location of poisons, \npoisonous or venomous creatures, and magical \ncontagions within 30 feet of yourself. You sense the \nkind of poison, creature, or contagion in each case.\n\t The spell is blocked by 1 foot of stone, dirt, or \nwood; 1 inch of metal; or a thin sheet of lead."
+    ],
+    [
+      "Divine Favor",
+      1,
+      "Bonus action",
+      "Self",
+      "Until the spell ends, your attacks with weapons deal \nan extra 1d4 Radiant damage on a hit."
+    ],
+    [
+      "Heroism",
+      1,
+      "Action",
+      "Touch",
+      "A willing creature you touch is imbued with brav-\nery. Until the spell ends, the creature is immune to \nthe Frightened condition and gains Temporary Hit \nPoints equal to your spellcasting ability modifier at \nthe start of each of its turns.\n\t Using a Higher-Level Spell Slot. You can target \none additional creature for each spell slot level \nabove 1."
+    ],
+    [
+      "Protection from Evil and Good",
+      1,
+      "Action",
+      "Touch",
+      "Until the spell ends, one willing creature you touch \nis protected against creatures that are Aberrations, \nCelestials, Elementals, Fey, Fiends, or Undead. \nThe protection grants several benefits. Creatures \nof those types have Disadvantage on attack rolls \nagainst the target. The target also can’t be pos-\nsessed by or gain the Charmed or Frightened condi-\ntions from them. If the target is already possessed, \nCharmed, or Frightened by such a creature, the tar-\nget has Advantage on any new saving throw against \nthe relevant effect."
+    ],
+    [
+      "Purify Food and Drink",
+      1,
+      "Action",
+      "10 feet",
+      "You remove poison and rot from nonmagical food \nand drink in a 5-foot-radius Sphere centered on a \npoint within range."
+    ],
+    [
+      "Wardaway",
+      1,
+      "Action",
+      "60 feet",
+      "Constitution save; constructs and undead automatically succeed. Failure: 2d4 force, speed halved until start of your next turn, and only action or bonus action on next turn. Success: half damage. +2d4 per higher slot."
+    ],
+    [
+      "Aid",
+      2,
+      "Action",
+      "30 feet",
+      "Choose up to three creatures within range. Each \ntarget’s Hit Point maximum and current Hit Points \nincrease by 5 for the duration.\n\t Using a Higher-Level Spell Slot. Each target’s Hit \nPoints increase by 5 for each spell slot level above 2."
+    ],
+    [
+      "Dueling Ground",
+      2,
+      "10 minutes or Ritual",
+      "Touch",
+      "Create 15-foot-radius sphere for 1 hour; designate two willing creatures. Ends if another creature enters. A target reduced to 0 HP or instantly killed instead becomes stable at 0 HP and teleports outside. +1 target per higher slot."
+    ],
+    [
+      "Gentle Repose",
+      2,
+      "Action",
+      "Touch",
+      "You touch a corpse or other remains. For the dura-\ntion, the target is protected from decay and can’t \nbecome Undead.\n\t The spell also effectively extends the time limit on \nraising the target from the dead, since days spent \nunder the influence of this spell don’t count against \nthe time limit of spells such as Raise Dead."
+    ],
+    [
+      "Lesser Restoration",
+      2,
+      "Bonus action",
+      "Touch",
+      "You touch a creature and end one condition on it: \nBlinded, Deafened, Paralyzed, or Poisoned."
+    ],
+    [
+      "Locate Object",
+      2,
+      "Action",
+      "Self",
+      "Describe or name an object that is familiar to you. \nYou sense the direction to the object’s location if \nthat object is within 1,000 feet of you. If the object is \nin motion, you know the direction of its movement.\n\t The spell can locate a specific object known to you \nif you have seen it up close-within 30 feet-at least \nonce. Alternatively, the spell can locate the nearest \nobject of a particular kind, such as a certain kind of \napparel, jewelry, furniture, tool, or weapon.\n\t This spell can’t locate an object if any thickness \nof lead blocks a direct path between you and the \nobject."
+    ],
+    [
+      "Magic Weapon",
+      2,
+      "Bonus action",
+      "Touch",
+      "You touch a nonmagical weapon. Until the spell \nends, that weapon becomes a magic weapon with a \n+1 bonus to attack rolls and damage rolls. The spell \nends early if you cast it again.\n\t Using a Higher-Level Spell Slot. The bonus in-\ncreases to +2 with a level 3-5 spell slot. The bonus \nincreases to +3 with a level 6+ spell slot."
+    ],
+    [
+      "Pinky Swear",
+      2,
+      "Action",
+      "Touch",
+      "Promise of up to 25 words to touched creature. For 24 hours, knowingly breaking it alerts target within 1 mile and causes burning for 1 fire damage at start of each turn."
+    ],
+    [
+      "Prayer of Healing",
+      2,
+      "10 minutes",
+      "30 feet",
+      "Up to five creatures of your choice who remain \nwithin range for the spell’s entire casting gain the \nbenefits of a Short Rest and also regain 2d8 Hit \nPoints. A creature can’t be affected by this spell \nagain until that creature finishes a Long Rest.\n\t Using a Higher-Level Spell Slot. The healing in-\ncreases by 1d8 for each spell slot level above 2."
+    ],
+    [
+      "Protection from Poison",
+      2,
+      "Action",
+      "Touch",
+      "You touch a creature and end the Poisoned condi-\ntion on it. For the duration, the target has Advan-\ntage on saving throws to avoid or end the Poisoned \ncondition, and it has Resistance to Poison damage."
+    ],
+    [
+      "Searing Orb",
+      2,
+      "Action",
+      "60 feet",
+      "Ranged spell attack for 3d4 radiant; hit or miss, target and creatures within 10 feet make Constitution save or blinded until end of next turn. +1d4 per higher slot."
+    ],
+    [
+      "Shining Smite",
+      2,
+      "Bonus action",
+      "Self\nComponent: V",
+      "The target hit by the strike takes an extra 2d6 Radi-\nant damage from the attack. Until the spell ends, the \ntarget sheds Bright Light in a 5-foot radius, attack \nrolls against it have Advantage, and it can’t benefit \nfrom the Invisible condition.\n\t Using a Higher-Level Spell Slot. The damage in-\ncreases by 1d6 for each spell slot level above 2."
+    ],
+    [
+      "Warding Bond",
+      2,
+      "Action",
+      "Touch",
+      "You touch another creature that is willing and \ncreate a mystic connection between you and the \ntarget until the spell ends. While the target is \nwithin 60 feet of you, it gains a +1 bonus to AC and \nsaving throws, and it has Resistance to all damage. \nAlso, each time it takes damage, you take the same \namount of damage.\n\t The spell ends if you drop to 0 Hit Points or if you \nand the target become separated by more than 60 \nfeet. It also ends if the spell is cast again on either of \nthe connected creatures."
+    ],
+    [
+      "Zone of Truth",
+      2,
+      "Action",
+      "60 feet",
+      "You create a magical zone that guards against de-\nception in a 15-foot-radius Sphere centered on a \npoint within range. Until the spell ends, a creature \nthat enters the spell’s area for the first time on a \nturn or starts its turn there makes a Charisma sav-\ning throw. On a failed save, a creature can’t speak a \ndeliberate lie while in the radius. You know whether \na creature succeeds or fails on this save.\n\t An affected creature is aware of the spell and \ncan avoid answering questions to which it would \nnormally respond with a lie. Such a creature can be \nevasive yet must be truthful."
+    ]
+  ],
+  "features": [
+    [
+      "Lay on Hands",
+      "Bonus action",
+      "Healing pool currently 0, as recorded on character sheet."
+    ],
+    [
+      "Divine Sense",
+      "Bonus action",
+      "Expend one Channel Divinity use to sense Celestials, Fiends and Undead within 60 feet and consecrated or desecrated places or objects for 10 minutes or until incapacitated."
+    ],
+    [
+      "Conjure Undead",
+      "Bonus action",
+      "Expend one Channel Divinity to summon three Skeletons or Zombies in visible unoccupied spaces within 30 feet. They last 1 minute, act immediately after you on your initiative, obey verbal commands without an action; otherwise Dodge and avoid danger."
+    ],
+    [
+      "Dreadful Aspect",
+      "Other combat ability",
+      "Immediately after Divine Smite, expend Channel Divinity. Chosen creatures within 30-foot emanation make Wisdom save DC 16 or frightened for 1 minute; repeat at end of each turn."
+    ],
+    [
+      "Channel Divinity",
+      "Other combat ability",
+      "Two uses; regain one on short rest and all on long rest."
+    ],
+    [
+      "Extra Attack",
+      "Other combat ability",
+      "Attack twice with the Attack action."
+    ],
+    [
+      "Faithful Steed",
+      "Passive",
+      "Find Steed once per long rest without a slot."
+    ],
+    [
+      "Divine Smite",
+      "Passive",
+      "One free cast per long rest."
+    ],
+    [
+      "Weapon Mastery",
+      "Other combat ability",
+      "Greatsword: Graze, deal Strength modifier damage on miss. Mace gauntlets: Sap, disadvantage on next attack before start of your next turn."
+    ],
+    [
+      "Sustained Symbiosis",
+      "Reaction",
+      "When you fail a saving throw, expend one Hit Die and add its roll to the save. Three uses per long rest."
+    ],
+    [
+      "Entwined Existence",
+      "Passive",
+      "Symbiote cannot be targeted; dies and revives with you."
+    ],
+    [
+      "Symbiotic Agenda",
+      "Other combat ability",
+      "On a natural 1 on a D20 Test, make DC 16 Charisma save or be charmed for 1d12 hours and follow symbiote commands. Repeat on taking damage. DM may call for save when acting against its agenda."
+    ]
+  ],
+  "attacks": [
+    [
+      "Gauntlets (Mace)",
+      "Action",
+      "+6 to hit; 1d6+4 bludgeoning; Sap."
+    ],
+    [
+      "Unarmed Strike",
+      "Action",
+      "+6 to hit; 5 bludgeoning."
+    ],
+    [
+      "Opportunity Attack",
+      "Reaction",
+      "Make one melee attack against a visible creature leaving your reach using its movement, action, bonus action or reaction."
+    ]
+  ],
+  "equipment": [
+    "Chain mail",
+    "Longsword",
+    "Javelin",
+    "Chest",
+    "Stack (Wooden)",
+    "Common clothes",
+    "Backpack",
+    "Reliquary",
+    "Crowbar",
+    "Hammer",
+    "Holy water flask",
+    "Manacles",
+    "Steel mirror",
+    "Oil flask",
+    "Tinderbox",
+    "Torch",
+    "2 sashimi",
+    "Health potion",
+    "Tentacle",
+    "2 roper fangs",
+    "Satchel (mystery contents)",
+    "1 wild shape",
+    "495 GP, 12 SP"
+  ],
+  "notes": "Chaotic Neutral. Abyssal, Celestial, Common, Dwarvish, Elvish, Gnomish. Pedicure kit.",
+  "piety": [
+    {
+      "deity": "Heliod",
+      "score": 8,
+      "blessings": [
+        {
+          "name": "Heliod's Devotee",
+          "description": "Cast Bless once per long rest without a spell slot using Wisdom."
+        }
+      ]
+    },
+    {
+      "deity": "Xenagos",
+      "score": 9,
+      "blessings": [
+        {
+          "name": "Xenagos's Devotee",
+          "description": "Cast Tasha's Hideous Laughter five times per long rest without a spell slot using Charisma."
+        }
+      ]
+    },
+    {
+      "deity": "Phenax",
+      "score": 6,
+      "blessings": [
+        {
+          "name": "Phenax's Devotee",
+          "description": "Cast Disguise Self five times per long rest without a spell slot using Charisma. Your shadow retains your original appearance."
+        }
+      ]
+    },
+    {
+      "deity": "Ephara",
+      "score": 3,
+      "blessings": [
+        {
+          "name": "Ephara's Devotee",
+          "description": "Cast Comprehend Languages once per long rest without a spell slot using Intelligence."
+        }
+      ]
+    },
+    {
+      "deity": "Mogis",
+      "score": 3,
+      "blessings": [
+        {
+          "name": "Mogis's Devotee",
+          "description": "Cast Searing Smite twice per long rest without a spell slot using Constitution (DC 13)."
+        }
+      ]
+    },
+    {
+      "deity": "Kruphix",
+      "score": 2,
+      "blessings": []
+    },
+    {
+      "deity": "Iroas",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Karametra",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Klothys",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Nylea",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Erebos",
+      "score": 0,
+      "blessings": []
+    }
+  ]
+};
+window.TherosPietyAudit.Lrac={"Heliod":8,"Xenagos":9,"Phenax":6,"Ephara":3,"Mogis":3,"Kruphix":2,"Iroas":1,"Karametra":1,"Klothys":1,"Nylea":1,"Erebos":0};

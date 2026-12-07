@@ -82,3 +82,5 @@ Interactive battle maps and token movement; continue physical maps.
 - Publish updated firestore.rules.txt; live-test owner/DM resource and status permissions, clear/remove cleanup and mobile layout. Rules not deployed by GitHub.
 
 Billiam sheet and NPC combat integration implemented; live verification pending.
+
+- Lrac sheet implemented; all eight roster sheets available. See lrac-notes.txt for unresolved details.
