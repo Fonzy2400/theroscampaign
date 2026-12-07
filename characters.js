@@ -534,7 +534,7 @@ window.TherosCharacters.Ecosynth = {
   ],
   "notes": "Neutral; bonded to Nessian Woods. Three feet tall, vine-like hair, large brown hat, large hands and long fingernails, animal-skin clothes; speaks loudly. AC 13 retained from sheet despite leather and shield discrepancy. Spell DC and attack corrected by DM. Forest ancestry, Primal Order, feat, languages, prepared spell status, Lightning Bolt and blessing details pending. Recorded forms: Giant Frog, Poisonous Snake, Mule, Mastiff, Crab, Arctic Fox. No current HP or resource values stored. Rules summaries provisional."
 };
-window.therosAppendWildShape=function(parent,character){if(!character?.wildShape)return;const cfg=character.wildShape;const make=(tag,value)=>{const n=document.createElement(tag);if(value!==undefined)n.textContent=value;return n};const detail=(name)=>{const n=make('details');n.append(make('summary',name));return n};const list=(window.TherosCreatures||[]).filter(c=>c.statBlock?.type?.toLowerCase()==='beast'&&typeof c.cr==='number'&&c.cr<=cfg.maxCR&&(cfg.allowFly||(!c.statBlock.speed?.fly&&!/\\bfly\\b/i.test(c.speed||'')))).sort((a,b)=>a.cr-b.cr||a.name.localeCompare(b.name));for(const [cr,label] of [[0,'0'],[0.125,'⅛'],[0.25,'¼'],[0.5,'½']]){if(cr>cfg.maxCR)continue;const group=detail('CR '+label);for(const c of list.filter(x=>x.cr===cr)){const b=c.statBlock,card=detail(c.name);card.append(make('p',[b.size,b.type,'AC '+c.ac,'HP '+c.hp+' ('+c.dice+')',c.speed].filter(Boolean).join(' · ')));if(b.abilities)card.append(make('p',Object.entries(b.abilities).map(([k,v])=>k.toUpperCase()+' '+v.score+' (save '+(v.save>=0?'+':'')+v.save+')').join(' · ')));for(const k of ['skills','senses','languages','resistances','immunities','vulnerabilities','condition_immunities'])if(b[k])card.append(make('p',k.replaceAll('_',' ')+': '+(typeof b[k]==='object'?JSON.stringify(b[k]):b[k])));for(const a of c.abilities||[]){const sub=detail(a.type+' — '+a.name);sub.append(make('p',a.description));if(window.therosAppendSpells)window.therosAppendSpells(sub,a);card.append(sub)}group.append(card)}if(group.children.length===1)group.append(make('p','No verified eligible entries in the imported library.'));parent.append(group)}parent.append(make('p','Only imported stat blocks with known Beast type, CR and speed are listed. Missing catalogue entries are not classified here; imported rules are provisional.'));};
+window.therosAppendWildShape=function(parent,character){if(!character?.wildShape)return;const cfg=character.wildShape;const make=(tag,value)=>{const n=document.createElement(tag);if(value!==undefined)n.textContent=value;return n};const detail=(name)=>{const n=make('details');n.append(make('summary',name));return n};const list=(window.TherosCreatures||[]).filter(c=>c.statBlock?.type?.toLowerCase()==='beast'&&typeof c.cr==='number'&&c.cr<=cfg.maxCR&&(cfg.allowFly||(!c.statBlock.speed?.fly&&!/\\bfly\\b/i.test(c.speed||'')))).sort((a,b)=>a.cr-b.cr||a.name.localeCompare(b.name));for(const [cr,label] of [[0,'0'],[0.125,'⅛'],[0.25,'¼'],[0.5,'½'],[1,'1']]){if(cr>cfg.maxCR)continue;const group=detail('CR '+label);for(const c of list.filter(x=>x.cr===cr)){const b=c.statBlock,card=detail(c.name);card.append(make('p',[b.size,b.type,'AC '+Math.max(Number(c.ac)||0,cfg.minimumAC||0)+(cfg.tempHP?' · '+cfg.tempHP+' temporary HP':''),'HP '+c.hp+' ('+c.dice+')',c.speed].filter(Boolean).join(' · ')));if(b.abilities)card.append(make('p',Object.entries(b.abilities).map(([k,v])=>k.toUpperCase()+' '+v.score+' (save '+(v.save>=0?'+':'')+v.save+')').join(' · ')));for(const k of ['skills','senses','languages','resistances','immunities','vulnerabilities','condition_immunities'])if(b[k])card.append(make('p',k.replaceAll('_',' ')+': '+(typeof b[k]==='object'?JSON.stringify(b[k]):b[k])));for(const a of c.abilities||[]){const sub=detail(a.type+' — '+a.name);sub.append(make('p',a.description));if(window.therosAppendSpells)window.therosAppendSpells(sub,a);card.append(sub)}group.append(card)}if(group.children.length===1)group.append(make('p','No verified eligible entries in the imported library.'));parent.append(group)}};
 window.TherosCharacters.Ecosynth.piety=[{deity:"Nylea",score:3,blessings:[{name:"Nylea's Devotee",description:"Cast Hunter's Mark without expending a spell slot three times per long rest (Wisdom modifier). Wisdom is the spellcasting ability. Casting time: Bonus action."}]}];
 window.TherosCharacters.Ecosynth.features=window.TherosCharacters.Ecosynth.features.filter(f=>f[0]!=="Nylea’s blessing");
 window.TherosCharacters.Ecosynth.spells.find(s=>s[0]==="Hunter's Mark")[4]+=" Nylea's Devotee: three free castings per long rest using Wisdom.";
@@ -1131,3 +1131,348 @@ window.TherosCharacters.Cucumber={
   ]
 };
 window.TherosPietyAudit.Cucumber={"Phenax":10,"Ephara":3,"Karametra":2,"Kruphix":2,"Mogis":1,"Iroas":1,"Erebos":-1};
+
+window.TherosCharacters.Celery={
+  "name": "Celery Applebottom",
+  "level": 5,
+  "species": "Gnome",
+  "class": "Druid — Circle of the Moon",
+  "background": "Parks Service Bureaucrat",
+  "deity": "Nylea",
+  "xp": 1300,
+  "ac": 12,
+  "maxHP": 43,
+  "speed": 30,
+  "proficiency": 3,
+  "spellDC": 15,
+  "spellAttack": 7,
+  "abilities": [
+    [
+      "STR",
+      8
+    ],
+    [
+      "DEX",
+      10
+    ],
+    [
+      "CON",
+      16
+    ],
+    [
+      "INT",
+      13
+    ],
+    [
+      "WIS",
+      18
+    ],
+    [
+      "CHA",
+      12
+    ]
+  ],
+  "saveProficiencies": [
+    "INT",
+    "WIS"
+  ],
+  "skillProficiencies": [
+    "Nature",
+    "Animal Handling",
+    "Perception"
+  ],
+  "skillOverrides": {
+    "Arcana": 5,
+    "Nature": 8
+  },
+  "slots": [
+    4,
+    3,
+    2
+  ],
+  "wildShape": {
+    "maxCR": 1,
+    "allowFly": false,
+    "minimumAC": 17,
+    "tempHP": 15
+  },
+  "features": [
+    [
+      "Wild Shape",
+      "Bonus action",
+      "Two uses; regain one on short rest and all on long rest. Transform into a nonflying beast of CR 1 or lower for up to 2 hours. Gain 15 temporary HP; AC is 17 or the beast's AC, whichever is higher. Retain mental ability scores and eligible proficiencies. Circle spells can be cast in beast form."
+    ],
+    [
+      "Wild Resurgence",
+      "Other combat ability",
+      "If you have no Wild Shape uses, expend a spell slot to regain one (no action). Once per long rest, expend a Wild Shape use to regain a level 1 spell slot."
+    ],
+    [
+      "Wild Companion",
+      "Action",
+      "Expend a spell slot or Wild Shape use to cast Find Familiar without material components. Familiar is Fey and disappears at the end of a long rest."
+    ],
+    [
+      "Circle of the Moon Spells",
+      "Other combat ability",
+      "You can cast Starry Wisp, Cure Wounds, Moonbeam and Conjure Animals while Wild Shaped."
+    ],
+    [
+      "Primal Order — Magician",
+      "Passive",
+      "Extra druid cantrip; add Wisdom modifier (+4) to Arcana and Nature checks."
+    ],
+    [
+      "Gnomish Cunning",
+      "Other combat ability",
+      "Advantage on Intelligence, Wisdom and Charisma saving throws."
+    ],
+    [
+      "Darkvision",
+      "Passive",
+      "Darkvision 60 feet."
+    ],
+    [
+      "Grappler",
+      "Other combat ability",
+      "Once per turn when you hit with an Unarmed Strike as part of the Attack action, you can use both Damage and Grapple options. Advantage on attacks against creatures grappled by you. Moving a grappled creature of your size or smaller does not cost extra movement."
+    ]
+  ],
+  "spells": [
+    [
+      "Starry Wisp",
+      0,
+      "Action",
+      "60 ft.",
+      "Ranged spell attack; 2d8 radiant. Until the end of your next turn, target sheds dim light in a 10-foot radius and cannot benefit from invisibility."
+    ],
+    [
+      "Resistance",
+      0,
+      "Action",
+      "Touch",
+      "See spell rules."
+    ],
+    [
+      "Poison Spray",
+      0,
+      "Action",
+      "30 ft.",
+      "See spell rules."
+    ],
+    [
+      "Minor Illusion",
+      0,
+      "Action",
+      "30 ft.",
+      "See spell rules."
+    ],
+    [
+      "True Strike",
+      0,
+      "Action",
+      "Self",
+      "See spell rules."
+    ],
+    [
+      "Mage Hand",
+      0,
+      "Action",
+      "30 ft.",
+      "Create a spectral hand for up to 1 minute; manipulate objects up to 10 pounds. Kruphix also grants this cantrip using Intelligence."
+    ],
+    [
+      "Cure Wounds",
+      1,
+      "Action",
+      "Touch",
+      "Restore 2d8+3 HP; +2d8 per higher slot."
+    ],
+    [
+      "Jump",
+      1,
+      "Bonus action",
+      "Touch",
+      "See spell rules."
+    ],
+    [
+      "Longstrider",
+      1,
+      "Action",
+      "Touch",
+      "See spell rules."
+    ],
+    [
+      "Speak with Animals",
+      1,
+      "Action",
+      "Self",
+      "Ritual; communicate with beasts for 10 minutes. Ancestry-based free casts remain unconfirmed. Nylea's Votary: three free castings per long rest using Wisdom."
+    ],
+    [
+      "Fog Cloud",
+      1,
+      "Action",
+      "120 ft.",
+      "See spell rules."
+    ],
+    [
+      "Animal Friendship",
+      1,
+      "Action",
+      "30 ft.",
+      "See spell rules."
+    ],
+    [
+      "Hunter's Mark",
+      1,
+      "Bonus action",
+      "90 ft.",
+      "Concentration up to 1 hour; deal extra 1d6 force on hits against marked target; move mark with bonus action after target drops. Nylea's Devotee: three free castings per long rest using Wisdom."
+    ],
+    [
+      "Disguise Self",
+      1,
+      "Action",
+      "Self",
+      "Phenax: free casts equal to Charisma modifier (minimum one) per long rest; change your apparent appearance for 1 hour; your shadow retains your original appearance."
+    ],
+    [
+      "Comprehend Languages",
+      1,
+      "Action",
+      "Self",
+      "Piety: free castings equal to Intelligence modifier (minimum one) per long rest; understand literal spoken and written language for 1 hour."
+    ],
+    [
+      "Detect Magic",
+      1,
+      "Action",
+      "Self",
+      "Piety: free castings equal to Intelligence modifier (minimum one) per long rest; concentration up to 10 minutes, sense magic within 30 ft."
+    ],
+    [
+      "Find Familiar",
+      1,
+      "1 hour",
+      "10 ft.",
+      "See spell rules."
+    ],
+    [
+      "Moonbeam",
+      2,
+      "Action",
+      "120 ft.",
+      "Concentration up to 1 minute. 5-foot-radius, 40-foot-high cylinder of dim light. When the cylinder appears, enters a creature's space, or a creature enters it or ends its turn there, Constitution save for 2d10 radiant, half on success (once per turn). Shapechangers have disadvantage and revert on failure. Move the beam up to 60 feet with a Magic action. +1d10 per higher slot."
+    ],
+    [
+      "Barkskin",
+      2,
+      "Bonus action",
+      "Touch",
+      "See spell rules."
+    ],
+    [
+      "Enlarge/Reduce",
+      2,
+      "Action",
+      "30 ft.",
+      "See spell rules."
+    ],
+    [
+      "Conjure Animals",
+      3,
+      "Action",
+      "60 ft.",
+      "See spell rules."
+    ]
+  ],
+  "attacks": [
+    [
+      "Quarterstaff",
+      "Action",
+      "+2 to hit; 1d6−1 bludgeoning (1d8−1 two-handed)."
+    ],
+    [
+      "Sickle",
+      "Action",
+      "+2 to hit; 1d4−1 slashing."
+    ],
+    [
+      "Opportunity Attack",
+      "Reaction",
+      "Make one melee attack against a visible creature leaving your reach using its movement, action, bonus action or reaction."
+    ]
+  ],
+  "equipment": [
+    "Leather armor",
+    "Shield",
+    "Helmet (+1 Intelligence, included in score)",
+    "Sickle",
+    "Quarterstaff druidic focus",
+    "Explorer’s pack",
+    "Herbalism kit",
+    "Potion of water breathing",
+    "Mystery goo from ghost/banshee",
+    "217 GP"
+  ],
+  "notes": "Languages: Common, Gnomish, Druidic.",
+  "piety": [
+    {
+      "deity": "Nylea",
+      "score": 8,
+      "blessings": [
+        {
+          "name": "Nylea's Devotee",
+          "description": "Cast Hunter's Mark four times per long rest without a spell slot using Wisdom."
+        }
+      ]
+    },
+    {
+      "deity": "Phenax",
+      "score": 4,
+      "blessings": [
+        {
+          "name": "Phenax's Devotee",
+          "description": "Cast Disguise Self once per long rest without a spell slot using Charisma. Your shadow retains your original appearance."
+        }
+      ]
+    },
+    {
+      "deity": "Ephara",
+      "score": 3,
+      "blessings": [
+        {
+          "name": "Ephara's Devotee",
+          "description": "Cast Comprehend Languages once per long rest without material components using Intelligence."
+        }
+      ]
+    },
+    {
+      "deity": "Kruphix",
+      "score": 3,
+      "blessings": [
+        {
+          "name": "Kruphix's Devotee",
+          "description": "Cast Detect Magic once per long rest and learn Mage Hand using Intelligence."
+        }
+      ]
+    },
+    {
+      "deity": "Karametra",
+      "score": 2,
+      "blessings": []
+    },
+    {
+      "deity": "Iroas",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Erebos",
+      "score": -1,
+      "blessings": []
+    }
+  ]
+};
+window.TherosPietyAudit.Celery={"Nylea":8,"Phenax":4,"Ephara":3,"Kruphix":3,"Karametra":2,"Iroas":1,"Erebos":-1};

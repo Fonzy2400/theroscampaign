@@ -130,3 +130,5 @@ Spell UI: exact spell matches render full library text directly in the existing 
 Added Aristos level 5 Lore Bard, expertise, Jack of All Trades, piety and shared spell rendering. Unconfirmed details belong in developer notes, not player sheets.
 
 Added Cucumber level 5 Soulknife, psionic dice, Cunning Strike, weapon masteries and piety.
+
+Added Celery Moon Druid; shared Wild Shape supports CR 1 and Moon AC/temp HP.

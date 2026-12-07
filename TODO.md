@@ -70,3 +70,5 @@ Interactive battle maps and token movement; continue physical maps.
 - Aristos implemented; browser test pending.
 
 - Cucumber implemented; verify expertise and browser rendering.
+
+- Celery browser test; identify Sylune's Viper and confirm armor, ancestry, cantrip source.
