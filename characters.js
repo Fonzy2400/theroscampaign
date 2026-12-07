@@ -1691,3 +1691,420 @@ window.TherosCharacters["Shr'k"]={
   ]
 };
 window.TherosPietyAudit["Shr'k"]={"Mogis":3,"Phenax":4,"Ephara":2,"Iroas":1,"Karametra":1,"Erebos":-1};
+
+window.TherosCharacters['Gerry WithaGee']={
+  "name": "Gerry WithaGee",
+  "level": 5,
+  "species": "Aasimar",
+  "class": "Paladin — Oath of Glory",
+  "background": "Outlander",
+  "deity": "Kruphix",
+  "xp": 1300,
+  "ac": 18,
+  "maxHP": 52,
+  "speed": 30,
+  "proficiency": 3,
+  "spellDC": 14,
+  "spellAttack": 6,
+  "abilities": [
+    [
+      "STR",
+      14
+    ],
+    [
+      "DEX",
+      14
+    ],
+    [
+      "CON",
+      16
+    ],
+    [
+      "INT",
+      10
+    ],
+    [
+      "WIS",
+      10
+    ],
+    [
+      "CHA",
+      16
+    ]
+  ],
+  "saveProficiencies": [
+    "WIS",
+    "CHA"
+  ],
+  "skillProficiencies": [
+    "Athletics",
+    "Intimidation",
+    "Medicine",
+    "Survival"
+  ],
+  "expertise": [],
+  "slots": [
+    4,
+    2
+  ],
+  "spells": [
+    [
+      "Light",
+      0,
+      "Action",
+      "Touch",
+      "Aasimar cantrip using Charisma."
+    ],
+    [
+      "Mage Hand",
+      0,
+      "Action",
+      "30 ft.",
+      "Kruphix grants this cantrip using Intelligence."
+    ],
+    [
+      "Divine Smite",
+      1,
+      "Bonus action",
+      "Self",
+      "Always prepared; one free casting per long rest."
+    ],
+    [
+      "Find Steed",
+      2,
+      "Action",
+      "30 ft.",
+      "Always prepared; one free casting per long rest."
+    ],
+    [
+      "Guiding Bolt",
+      1,
+      "Action",
+      "120 ft.",
+      "Oath of Glory: always prepared."
+    ],
+    [
+      "Heroism",
+      1,
+      "Action",
+      "Touch",
+      "Oath of Glory: always prepared."
+    ],
+    [
+      "Enhance Ability",
+      2,
+      "Action",
+      "Touch",
+      "Oath of Glory: always prepared."
+    ],
+    [
+      "Magic Weapon",
+      2,
+      "Bonus action",
+      "Touch",
+      "Oath of Glory: always prepared."
+    ],
+    [
+      "Detect Magic",
+      1,
+      "Action",
+      "Self",
+      "Kruphix: one free casting per long rest using Intelligence; also a Paladin preparation option."
+    ],
+    [
+      "Disguise Self",
+      1,
+      "Action",
+      "Self",
+      "Phenax: three free castings per long rest using Charisma; shadow retains original appearance."
+    ]
+  ],
+  "preparationOptions": [
+    [
+      "Aid",
+      2,
+      "Action",
+      "30 feet",
+      "Choose up to three creatures within range. Each \ntarget’s Hit Point maximum and current Hit Points \nincrease by 5 for the duration.\n\t Using a Higher-Level Spell Slot. Each target’s Hit \nPoints increase by 5 for each spell slot level above 2."
+    ],
+    [
+      "Bless",
+      1,
+      "Action",
+      "30 feet",
+      "You bless up to three creatures within range. When-\never a target makes an attack roll or a saving throw \nbefore the spell ends, the target adds 1d4 to the at-\ntack roll or save.\n\t Using a Higher-Level Spell Slot. You can target \none additional creature for each spell slot level \nabove 1."
+    ],
+    [
+      "Command",
+      1,
+      "Action",
+      "60 feet",
+      "You speak a one-word command to a creature you \ncan see within range. The target must succeed on a \nWisdom saving throw or follow the command on its \nnext turn. Choose the command from these options:\nApproach. The target moves toward you by the \nshortest and most direct route, ending its turn if it \nmoves within 5 feet of you.\nDrop. The target drops whatever it is holding and \nthen ends its turn.\nFlee. The target spends its turn moving away from \nyou by the fastest available means.\nGrovel. The target has the Prone condition and then \nends its turn.\nHalt. On its turn, the target doesn’t move and takes \nno action or Bonus Action.\n\t Using a Higher-Level Spell Slot. You can affect \none additional creature for each spell slot level \nabove 1."
+    ],
+    [
+      "Cure Wounds",
+      1,
+      "Action",
+      "Touch",
+      "A creature you touch regains a number of Hit Points \nequal to 2d8 plus your spellcasting ability modifier.\n\t Using a Higher-Level Spell Slot. The healing in-\ncreases by 2d8 for each spell slot level above 1."
+    ],
+    [
+      "Detect Evil and Good",
+      1,
+      "Action",
+      "Self",
+      "For the duration, you sense the location of any Ab-\nerration, Celestial, Elemental, Fey, Fiend, or Undead \nwithin 30 feet of yourself. You also sense whether \nthe Hallow spell is active there and, if so, where.\n\t The spell is blocked by 1 foot of stone, dirt, or \nwood; 1 inch of metal; or a thin sheet of lead."
+    ],
+    [
+      "Detect Poison and Disease",
+      1,
+      "Action",
+      "Self",
+      "For the duration, you sense the location of poisons, \npoisonous or venomous creatures, and magical \ncontagions within 30 feet of yourself. You sense the \nkind of poison, creature, or contagion in each case.\n\t The spell is blocked by 1 foot of stone, dirt, or \nwood; 1 inch of metal; or a thin sheet of lead."
+    ],
+    [
+      "Divine Favor",
+      1,
+      "Bonus action",
+      "Self",
+      "Until the spell ends, your attacks with weapons deal \nan extra 1d4 Radiant damage on a hit."
+    ],
+    [
+      "Gentle Repose",
+      2,
+      "Action",
+      "Touch",
+      "You touch a corpse or other remains. For the dura-\ntion, the target is protected from decay and can’t \nbecome Undead.\n\t The spell also effectively extends the time limit on \nraising the target from the dead, since days spent \nunder the influence of this spell don’t count against \nthe time limit of spells such as Raise Dead."
+    ],
+    [
+      "Lesser Restoration",
+      2,
+      "Bonus action",
+      "Touch",
+      "You touch a creature and end one condition on it: \nBlinded, Deafened, Paralyzed, or Poisoned."
+    ],
+    [
+      "Locate Object",
+      2,
+      "Action",
+      "Self",
+      "Describe or name an object that is familiar to you. \nYou sense the direction to the object’s location if \nthat object is within 1,000 feet of you. If the object is \nin motion, you know the direction of its movement.\n\t The spell can locate a specific object known to you \nif you have seen it up close-within 30 feet-at least \nonce. Alternatively, the spell can locate the nearest \nobject of a particular kind, such as a certain kind of \napparel, jewelry, furniture, tool, or weapon.\n\t This spell can’t locate an object if any thickness \nof lead blocks a direct path between you and the \nobject."
+    ],
+    [
+      "Prayer of Healing",
+      2,
+      "10 minutes",
+      "30 feet",
+      "Up to five creatures of your choice who remain \nwithin range for the spell’s entire casting gain the \nbenefits of a Short Rest and also regain 2d8 Hit \nPoints. A creature can’t be affected by this spell \nagain until that creature finishes a Long Rest.\n\t Using a Higher-Level Spell Slot. The healing in-\ncreases by 1d8 for each spell slot level above 2."
+    ],
+    [
+      "Protection from Evil and Good",
+      1,
+      "Action",
+      "Touch",
+      "Until the spell ends, one willing creature you touch \nis protected against creatures that are Aberrations, \nCelestials, Elementals, Fey, Fiends, or Undead. \nThe protection grants several benefits. Creatures \nof those types have Disadvantage on attack rolls \nagainst the target. The target also can’t be pos-\nsessed by or gain the Charmed or Frightened condi-\ntions from them. If the target is already possessed, \nCharmed, or Frightened by such a creature, the tar-\nget has Advantage on any new saving throw against \nthe relevant effect."
+    ],
+    [
+      "Protection from Poison",
+      2,
+      "Action",
+      "Touch",
+      "You touch a creature and end the Poisoned condi-\ntion on it. For the duration, the target has Advan-\ntage on saving throws to avoid or end the Poisoned \ncondition, and it has Resistance to Poison damage."
+    ],
+    [
+      "Purify Food and Drink",
+      1,
+      "Action",
+      "10 feet",
+      "You remove poison and rot from nonmagical food \nand drink in a 5-foot-radius Sphere centered on a \npoint within range."
+    ],
+    [
+      "Searing Smite",
+      1,
+      "Bonus action",
+      "Self",
+      "As you hit the target, it takes an extra 1d6 Fire dam-\nage from the attack. At the start of each of its turns \nuntil the spell ends, the target takes 1d6 Fire dam-\nage and then makes a Constitution saving throw. \nOn a failed save, the spell continues. On a successful \nsave, the spell ends.\n\t Using a Higher-Level Spell Slot. All the damage \nincreases by 1d6 for each spell slot level above 1."
+    ],
+    [
+      "Shield of Faith",
+      1,
+      "Bonus action",
+      "60 feet",
+      "A shimmering field surrounds a creature of your \nchoice within range, granting it a +2 bonus to AC for \nthe duration."
+    ],
+    [
+      "Shining Smite",
+      2,
+      "Bonus action",
+      "Self",
+      "The target hit by the strike takes an extra 2d6 Radi-\nant damage from the attack. Until the spell ends, the \ntarget sheds Bright Light in a 5-foot radius, attack \nrolls against it have Advantage, and it can’t benefit \nfrom the Invisible condition.\n\t Using a Higher-Level Spell Slot. The damage in-\ncreases by 1d6 for each spell slot level above 2."
+    ],
+    [
+      "Warding Bond",
+      2,
+      "Action",
+      "Touch",
+      "You touch another creature that is willing and \ncreate a mystic connection between you and the \ntarget until the spell ends. While the target is \nwithin 60 feet of you, it gains a +1 bonus to AC and \nsaving throws, and it has Resistance to all damage. \nAlso, each time it takes damage, you take the same \namount of damage.\n\t The spell ends if you drop to 0 Hit Points or if you \nand the target become separated by more than 60 \nfeet. It also ends if the spell is cast again on either of \nthe connected creatures."
+    ],
+    [
+      "Zone of Truth",
+      2,
+      "Action",
+      "60 feet",
+      "You create a magical zone that guards against de-\nception in a 15-foot-radius Sphere centered on a \npoint within range. Until the spell ends, a creature \nthat enters the spell’s area for the first time on a \nturn or starts its turn there makes a Charisma sav-\ning throw. On a failed save, a creature can’t speak a \ndeliberate lie while in the radius. You know whether \na creature succeeds or fails on this save.\n\t An affected creature is aware of the spell and \ncan avoid answering questions to which it would \nnormally respond with a lie. Such a creature can be \nevasive yet must be truthful."
+    ],
+    [
+      "Wrathful Smite",
+      1,
+      "Bonus action",
+      "Self",
+      "Immediately after a melee weapon or unarmed hit, deal extra 1d6 necrotic damage; target makes a Wisdom save or is frightened until the spell ends. Repeat save at end of each turn. Concentration up to 1 minute; extra 1d6 per higher slot."
+    ],
+    [
+      "Compelled Duel",
+      1,
+      "Bonus action",
+      "30 ft.",
+      "Wisdom save; on failure target has disadvantage attacking others and must make a Wisdom save to move more than 30 feet away. Concentration up to 1 minute; ends under the spell's early-ending conditions."
+    ],
+    [
+      "Thunderous Smite",
+      1,
+      "Bonus action",
+      "Self",
+      "Immediately after a melee weapon or unarmed hit, deal extra 2d6 thunder damage; Strength save or pushed 10 feet and knocked prone. Audible 300 feet; extra 1d6 per higher slot."
+    ]
+  ],
+  "features": [
+    [
+      "Lay on Hands",
+      "Bonus action",
+      "25 HP pool per long rest. Restore HP by touch; expend 5 points to remove Poisoned instead."
+    ],
+    [
+      "Divine Sense",
+      "Bonus action",
+      "Expend one Channel Divinity use to sense Celestials, Fiends and Undead within 60 feet and consecrated or desecrated places or objects for 10 minutes or until incapacitated."
+    ],
+    [
+      "Peerless Athlete",
+      "Bonus action",
+      "Expend one Channel Divinity use; for 1 hour gain advantage on Athletics and Acrobatics checks and increase carrying, pushing, dragging and lifting capacity twofold; long and high jumps increase by 10 feet."
+    ],
+    [
+      "Inspiring Smite",
+      "Other combat ability",
+      "Immediately after casting Divine Smite, expend one Channel Divinity use to distribute 2d8+5 temporary HP among creatures of your choice within 30 feet, including yourself."
+    ],
+    [
+      "Channel Divinity",
+      "Other combat ability",
+      "Two uses; regain one on short rest and all on long rest."
+    ],
+    [
+      "Extra Attack",
+      "Other combat ability",
+      "Attack twice when taking the Attack action."
+    ],
+    [
+      "Faithful Steed",
+      "Passive",
+      "Find Steed always prepared; cast once per long rest without a slot."
+    ],
+    [
+      "Celestial Revelation — Heavenly Wings",
+      "Bonus action",
+      "Once per long rest, transform for 1 minute. Gain flying speed equal to walking speed; once on each of your turns when you damage a target with an attack or spell, deal 3 extra radiant damage."
+    ],
+    [
+      "Healing Hands",
+      "Action",
+      "Touch a creature and restore 3d4 HP once per long rest."
+    ],
+    [
+      "Celestial Resistance",
+      "Other combat ability",
+      "Resistance to radiant and necrotic damage."
+    ],
+    [
+      "Darkvision",
+      "Passive",
+      "60 feet."
+    ],
+    [
+      "Weapon Mastery",
+      "Other combat ability",
+      "Longsword: Sap (target has disadvantage on next attack before start of your next turn). Javelin: Slow (reduce speed by 10 feet until start of your next turn on damaging hit)."
+    ]
+  ],
+  "attacks": [
+    [
+      "Longsword",
+      "Action",
+      "+5 to hit; 1d8+2 slashing, versatile 1d10+2; Sap."
+    ],
+    [
+      "Javelin",
+      "Action",
+      "+5 to hit; 1d6+2 piercing; thrown 30/120 ft.; Slow."
+    ],
+    [
+      "Opportunity Attack",
+      "Reaction",
+      "Make one melee attack against a visible creature leaving your reach using its movement, action, bonus action or reaction."
+    ]
+  ],
+  "equipment": [
+    "Chain mail",
+    "Shield",
+    "Longsword",
+    "6 javelins",
+    "Holy symbol",
+    "Priest's pack",
+    "Potion of water breathing",
+    "Mushroom tea",
+    "Meat",
+    "Roots and market materials",
+    "288 GP",
+    "Silver adjustment: −9 +5 SP"
+  ],
+  "notes": "Common, Celestial. Neutral.",
+  "piety": [
+    {
+      "deity": "Kruphix",
+      "score": 8,
+      "blessings": [
+        {
+          "name": "Kruphix's Devotee",
+          "description": "Cast Detect Magic once per long rest without a spell slot and learn Mage Hand using Intelligence."
+        }
+      ]
+    },
+    {
+      "deity": "Phenax",
+      "score": 3,
+      "blessings": [
+        {
+          "name": "Phenax's Devotee",
+          "description": "Cast Disguise Self three times per long rest without a spell slot using Charisma. Your shadow retains your original appearance."
+        }
+      ]
+    },
+    {
+      "deity": "Ephara",
+      "score": 2,
+      "blessings": []
+    },
+    {
+      "deity": "Iroas",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Xenagos",
+      "score": 0,
+      "blessings": []
+    }
+  ]
+};
+window.TherosPietyAudit['Gerry WithaGee']={"Kruphix":8,"Phenax":3,"Ephara":2,"Iroas":1,"Xenagos":0};

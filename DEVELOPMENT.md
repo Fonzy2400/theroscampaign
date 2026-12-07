@@ -138,3 +138,5 @@ DM allows all published books; added Syluné's Viper and Aura of Vitality to Cel
 DM combat reference now includes every initiative entry, including player-owned characters, using the same shared ability renderer. Player ownership filtering unchanged.
 
 Added Shr'k Berserker Barbarian, confirmed STR 16, AC 13, speed 40; piety spells and shared combat menus. Player-facing ruby ring remains unidentified.
+
+Added Gerry Oath of Glory; preparation reference separate from always-prepared and granted magic, no automatic preparation tracking.
