@@ -124,3 +124,5 @@ Added static Piety working ledger and Recaps archive; shared attendance awards p
 
 
 DM approved shared awards regardless of attendance; grouped piety by deity and synchronized Vida/Ecosynth balances. Kruphix shown even below threshold.
+
+Spell UI: exact spell matches render full library text directly in the existing dropdown, with character-specific piety notes; no nested duplicate spell cards. Creature multi-spell references retain individual spell cards.
