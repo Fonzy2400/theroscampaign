@@ -142,3 +142,5 @@ Added Shr'k Berserker Barbarian, confirmed STR 16, AC 13, speed 40; piety spells
 Added Gerry Oath of Glory; preparation reference separate from always-prepared and granted magic, no automatic preparation tracking.
 
 Encounter-only initiative row details: manual resource counters (private DM/owner) and public statuses for every combatant. Paper authoritative. No sheet sync or auto expenditure. New rules must be published in Firebase console before use. TV unchanged.
+
+Applied statuses expand into concise 2024 rules summaries; successful resource transactions now update the initiating client's state directly in addition to snapshot synchronization. No Firebase rules changes.
