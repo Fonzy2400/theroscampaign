@@ -2423,3 +2423,5 @@ window.TherosCharacters.Billiam={
   ]
 };
 window.TherosPietyAudit.Billiam={Erebos:8,Phenax:4,Ephara:1,Iroas:1};
+
+window.TherosCharacters.Billiam.features.push(["Obol of Renewal","Bonus action","Once per day, restore one expended spell slot of any level."]);window.TherosCharacters.Billiam.equipment.push("Obol of Renewal — magic item");

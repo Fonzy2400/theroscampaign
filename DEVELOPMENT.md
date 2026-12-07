@@ -146,3 +146,5 @@ Encounter-only initiative row details: manual resource counters (private DM/owne
 Applied statuses expand into concise 2024 rules summaries; successful resource transactions now update the initiating client's state directly in addition to snapshot synchronization. No Firebase rules changes.
 
 Billiam NPC sheet, NPC directory and DM combat picker with encounter pools. Legacy Grave Domain adapted to 2024 cleric. No rules changes.
+
+Billiam gains Obol of Renewal, bonus action once daily to restore any expended spell slot; manual encounter counter appended without changing existing indices. No Firebase changes.
