@@ -66,3 +66,5 @@ Interactive battle maps and token movement; continue physical maps.
 - Shared attendance ruling resolved; verify remaining blessing descriptions and character sheet rendering.
 
 - Verify missing full spell records and imported spell text; never add duplicate summary/full dropdowns.
+
+- Aristos implemented; browser test pending.

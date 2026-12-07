@@ -126,3 +126,5 @@ Added static Piety working ledger and Recaps archive; shared attendance awards p
 DM approved shared awards regardless of attendance; grouped piety by deity and synchronized Vida/Ecosynth balances. Kruphix shown even below threshold.
 
 Spell UI: exact spell matches render full library text directly in the existing dropdown, with character-specific piety notes; no nested duplicate spell cards. Creature multi-spell references retain individual spell cards.
+
+Added Aristos level 5 Lore Bard, expertise, Jack of All Trades, piety and shared spell rendering. Unconfirmed details belong in developer notes, not player sheets.

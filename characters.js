@@ -589,3 +589,293 @@ window.therosAppendPiety=function(parent,character){
   else ch.spells.push(["Command",1,"Action","60 ft.","Target makes a Wisdom save or follows a one-word command on its next turn. "+description]);
  }
 })();
+
+window.TherosCharacters.Aristos={
+  "name": "Aristos",
+  "level": 5,
+  "species": "Half-Elf",
+  "class": "Bard — College of Lore",
+  "background": "Scribe",
+  "deity": "Ephara",
+  "xp": 1300,
+  "ac": 13,
+  "maxHP": 36,
+  "speed": 30,
+  "proficiency": 3,
+  "spellDC": 14,
+  "spellAttack": 6,
+  "abilities": [
+    [
+      "STR",
+      12
+    ],
+    [
+      "DEX",
+      8
+    ],
+    [
+      "CON",
+      14
+    ],
+    [
+      "INT",
+      14
+    ],
+    [
+      "WIS",
+      14
+    ],
+    [
+      "CHA",
+      16
+    ]
+  ],
+  "saveProficiencies": [
+    "DEX",
+    "CHA"
+  ],
+  "skillProficiencies": [
+    "History",
+    "Investigation",
+    "Insight",
+    "Perception",
+    "Performance",
+    "Persuasion"
+  ],
+  "expertise": [
+    "Investigation",
+    "Perception"
+  ],
+  "slots": [
+    4,
+    3,
+    2
+  ],
+  "features": [
+    [
+      "Bardic Inspiration",
+      "Bonus action",
+      "Choose another creature within 60 feet that can see or hear you. It gains a d8 for 1 hour, which it can roll and add to a failed D20 Test, potentially turning failure into success. Three uses per short or long rest."
+    ],
+    [
+      "Cutting Words",
+      "Reaction",
+      "When a creature you can see within 60 feet makes a damage roll or succeeds on an ability check or attack roll, expend one Bardic Inspiration and subtract your d8 from its roll, potentially turning success into failure or reducing damage."
+    ],
+    [
+      "Font of Inspiration",
+      "Other combat ability",
+      "Regain all Bardic Inspiration uses on a short or long rest. You may expend a spell slot (no action required) to regain one expended use."
+    ],
+    [
+      "Jack of All Trades",
+      "Passive",
+      "Add half your proficiency bonus, rounded down (+1), to ability checks using a skill proficiency you lack and that do not otherwise include proficiency."
+    ],
+    [
+      "Expertise",
+      "Passive",
+      "Double proficiency for Investigation and Perception."
+    ],
+    [
+      "Darkvision",
+      "Passive",
+      "Darkvision 60 feet."
+    ],
+    [
+      "Fey Ancestry",
+      "Passive",
+      "Advantage on saving throws against being charmed; magic cannot put you to sleep."
+    ],
+    [
+      "Skilled",
+      "Feat",
+      "Gain proficiency in three skills or tools of your choice."
+    ]
+  ],
+  "spells": [
+    [
+      "Vicious Mockery",
+      0,
+      "Action",
+      "60 ft.",
+      "Wisdom save or 2d6 psychic damage and disadvantage on next attack roll."
+    ],
+    [
+      "Prestidigitation",
+      0,
+      "Action",
+      "10 ft.",
+      "Minor magical effects."
+    ],
+    [
+      "Message",
+      0,
+      "Action",
+      "120 ft.",
+      "Whisper a message and receive a reply."
+    ],
+    [
+      "Color Spray",
+      1,
+      "Action",
+      "Self",
+      "15-foot cone; Constitution save or blinded until end of your next turn."
+    ],
+    [
+      "Command",
+      1,
+      "Action",
+      "60 ft.",
+      "Wisdom save or obey one-word command."
+    ],
+    [
+      "Illusory Script",
+      1,
+      "1 minute",
+      "Touch",
+      "Create disguised writing for 10 days."
+    ],
+    [
+      "Comprehend Languages",
+      1,
+      "Action",
+      "Self",
+      "Understand literal spoken and written language."
+    ],
+    [
+      "Disguise Self",
+      1,
+      "Action",
+      "Self",
+      "Change appearance for 1 hour."
+    ],
+    [
+      "Detect Thoughts",
+      2,
+      "Action",
+      "Self",
+      "Concentration; read thoughts."
+    ],
+    [
+      "Zone of Truth",
+      2,
+      "Action",
+      "60 ft.",
+      "Charisma save; affected creatures cannot deliberately lie."
+    ],
+    [
+      "Mirror Image",
+      2,
+      "Action",
+      "Self",
+      "Create three illusory duplicates."
+    ],
+    [
+      "Cloud of Daggers",
+      2,
+      "Action",
+      "60 ft.",
+      "Concentration; 5-foot cube of daggers."
+    ],
+    [
+      "Dispel Magic",
+      3,
+      "Action",
+      "120 ft.",
+      "End spells on a target."
+    ],
+    [
+      "Hypnotic Pattern",
+      3,
+      "Action",
+      "120 ft.",
+      "Concentration; Wisdom save or charmed and incapacitated."
+    ]
+  ],
+  "attacks": [
+    [
+      "Dagger",
+      "Action",
+      "+4 to hit using Strength; 1d4+1 piercing. Finesse, light, thrown (20/60 ft.)."
+    ],
+    [
+      "Handaxe",
+      "Action",
+      "+4 to hit; 1d6+1 slashing. Light, thrown (20/60 ft.)."
+    ],
+    [
+      "Opportunity Attack",
+      "Reaction",
+      "When a creature you can see leaves your reach using its movement, action, bonus action or reaction, make one melee attack against it before it leaves."
+    ]
+  ],
+  "equipment": [
+    "Leather armor (recorded)",
+    "Two daggers",
+    "Handaxe",
+    "Spellcasting focus",
+    "Alchemist’s supplies",
+    "Cartographer’s tools",
+    "Calligrapher’s supplies",
+    "Fine clothes",
+    "Lamp",
+    "Oil (3 flasks)",
+    "Parchment (12 sheets)",
+    "231 GP, 7 SP, 9 CP"
+  ],
+  "notes": "Dashing looks. Languages: Common, Elven, Sylvan.",
+  "piety": [
+    {
+      "deity": "Ephara",
+      "score": 7,
+      "blessings": [
+        {
+          "name": "Ephara's Devotee",
+          "description": "Cast Comprehend Languages without material components twice per long rest using Intelligence."
+        }
+      ]
+    },
+    {
+      "deity": "Phenax",
+      "score": 4,
+      "blessings": [
+        {
+          "name": "Phenax's Devotee",
+          "description": "Cast Disguise Self without a spell slot three times per long rest using Charisma. Your shadow retains your original appearance."
+        }
+      ]
+    },
+    {
+      "deity": "Iroas",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Kruphix",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Klothys",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Karametra",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Xenagos",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Erebos",
+      "score": -1,
+      "blessings": []
+    }
+  ]
+};
+window.TherosPietyAudit.Aristos={"Ephara":7,"Phenax":4,"Iroas":1,"Kruphix":1,"Klothys":1,"Karametra":1,"Xenagos":1,"Erebos":-1};
