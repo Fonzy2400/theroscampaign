@@ -7,7 +7,7 @@ Last updated: 2026-12-04. Checked items are implemented, not necessarily fully r
 - [ ] Aristos
 - [ ] Celery
 - [ ] Cucumber
-- [ ] Ecosynth
+- [ ] Ecosynth — sheet and combat reference implemented; confirm outstanding sheet details and missing beast coverage
 - [ ] Gerry WithaGee
 - [ ] Lrac
 - [ ] Shr'k

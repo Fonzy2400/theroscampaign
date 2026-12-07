@@ -110,3 +110,7 @@ Vida is the first reusable character-sheet prototype. vida.html stores structure
 
 ### Shared character combat library
 characters.js is the shared read-only source for Vida's character sheet and combat abilities. Character roster names key the library. Spells, active features and attacks are categorized by action type; combat renders owned characters for players and participating party characters for DM. Expanded descriptions survive unrelated initiative updates. Descriptions are provisional summaries, not verified RAW. No Firebase changes.
+
+
+### Ecosynth
+Level 5 Druid sheet and combat integration added. Wild Shape nested CR/beast reference uses imported stat blocks only; no resource or transformation automation. Unconfirmed sheet details noted. No Firebase changes.

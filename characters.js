@@ -298,3 +298,250 @@ window.TherosCharacters = {
 };
 window.TherosCharacters.Vida.features.push(["Convert Spell Slot","Other combat ability","Expend a spell slot to regain sorcery points equal to its level. No action required."]);
 window.TherosCombatAbilities = function(character){return [...character.spells.map(([name,level,type,range,description])=>({name,type,description:(level?'Level '+level:'Cantrip')+' · '+range+'. '+description})),...character.features.map(([name,type,description])=>({name,type,description})),...(character.attacks||[]).map(([name,type,description])=>({name,type,description}))].filter(a=>['Action','Bonus action','Reaction','Metamagic','Other combat ability'].includes(a.type));};
+window.TherosCharacters.Ecosynth = {
+  "name": "Ecosynth",
+  "level": 5,
+  "species": "Gnome",
+  "class": "Druid — Circle of the Land (Forest)",
+  "background": "Folk Hero",
+  "deity": "Nylea",
+  "ac": 13,
+  "maxHP": 40,
+  "speed": 30,
+  "proficiency": 3,
+  "spellDC": 14,
+  "spellAttack": 6,
+  "abilities": [
+    [
+      "STR",
+      14
+    ],
+    [
+      "DEX",
+      12
+    ],
+    [
+      "CON",
+      16
+    ],
+    [
+      "INT",
+      8
+    ],
+    [
+      "WIS",
+      16
+    ],
+    [
+      "CHA",
+      10
+    ]
+  ],
+  "saveProficiencies": [
+    "INT",
+    "WIS"
+  ],
+  "skillProficiencies": [
+    "Animal Handling",
+    "Insight",
+    "Perception",
+    "Survival"
+  ],
+  "skillOverrides": {
+    "Arcana": 5,
+    "Nature": 5
+  },
+  "slots": [
+    4,
+    3,
+    2
+  ],
+  "wildShape": {
+    "maxCR": 0.5,
+    "allowFly": false
+  },
+  "features": [
+    [
+      "Tremorsense",
+      "Other combat ability",
+      "Campaign grant: 30 ft. Tremorsense; Ecosynth is deaf. Any enhanced interpretation is pending DM confirmation."
+    ],
+    [
+      "Wild Shape",
+      "Bonus action",
+      "Transform into an eligible beast; maximum CR 1/2, no flying speed. Standard level 5 capacity: two uses; regain one on a short rest and all on a long rest. Gain 5 temporary HP; retain mental ability scores. Cannot cast spells while transformed. Reference only; track uses and transformation manually."
+    ],
+    [
+      "Wild Companion",
+      "Action",
+      "Cast Find Familiar without material components by expending a spell slot or Wild Shape use; familiar is Fey and disappears after a long rest."
+    ],
+    [
+      "Land’s Aid",
+      "Action",
+      "Expend a Wild Shape use; choose a point within 60 ft. Creatures of your choice within 10 ft. make Constitution saves, taking 2d6 necrotic damage on failure or half on success; one creature of your choice there regains 2d6 HP."
+    ],
+    [
+      "Natural Recovery",
+      "Short rest",
+      "Once per long rest, recover expended spell slots totaling up to three levels during a short rest. Also cast one prepared Circle spell without a slot once per long rest."
+    ],
+    [
+      "Nylea’s blessing",
+      "Other combat ability",
+      "Piety 3: notes record three free Hunter’s Mark castings; reset timing pending confirmation."
+    ],
+    [
+      "Impersonation and Mimicry",
+      "Feat",
+      "Recorded in notes; exact feat and mechanics pending confirmation."
+    ]
+  ],
+  "spells": [
+    [
+      "Starry Wisp",
+      0,
+      "Action",
+      "60 ft.",
+      "Ranged spell attack; 2d8 radiant; target sheds dim light and cannot benefit from invisibility until your next turn."
+    ],
+    [
+      "Guidance",
+      0,
+      "Action",
+      "Touch",
+      "Concentration up to 1 minute; choose a skill; target adds 1d4 to checks using it."
+    ],
+    [
+      "Message",
+      0,
+      "Action",
+      "120 ft.",
+      "Send a whispered message to a target, which can reply privately."
+    ],
+    [
+      "Shocking Grasp",
+      0,
+      "Action",
+      "Touch",
+      "Melee spell attack; 2d8 lightning; target cannot make opportunity attacks until its next turn."
+    ],
+    [
+      "Speak with Animals",
+      1,
+      "Action",
+      "Self",
+      "Ritual; communicate with beasts for 10 minutes. Notes record two free casts; ancestry and current capacity unconfirmed."
+    ],
+    [
+      "Cure Wounds",
+      1,
+      "Action",
+      "Touch",
+      "Restore 2d8+3 HP; +2d8 per higher slot."
+    ],
+    [
+      "Ice Knife",
+      1,
+      "Action",
+      "60 ft.",
+      "Ranged spell attack for 1d10 piercing; target and creatures within 5 ft. make Dexterity saves or take 2d6 cold."
+    ],
+    [
+      "Healing Word",
+      1,
+      "Bonus action",
+      "60 ft.",
+      "Restore 2d4+3 HP; +2d4 per higher slot."
+    ],
+    [
+      "Sleep",
+      1,
+      "Action",
+      "60 ft.",
+      "Concentration up to 1 minute; creatures in a 5-ft. radius make Wisdom saves; failure incapacitates, a second failed save makes them unconscious."
+    ],
+    [
+      "Hunter's Mark",
+      1,
+      "Bonus action",
+      "90 ft.",
+      "Concentration up to 1 hour; deal extra 1d6 force on hits against marked target; move mark with bonus action after target drops."
+    ],
+    [
+      "Moonbeam",
+      2,
+      "Action",
+      "120 ft.",
+      "Concentration up to 1 minute; 5-ft. radius cylinder, Constitution save for 2d10 radiant, half on success; move beam up to 60 ft. with an action."
+    ],
+    [
+      "Spike Growth",
+      2,
+      "Action",
+      "150 ft.",
+      "Concentration up to 10 minutes; 20-ft. radius difficult terrain; 2d4 piercing per 5 ft. traveled."
+    ],
+    [
+      "Summon Beast",
+      2,
+      "Action",
+      "90 ft.",
+      "Concentration up to 1 hour; summon a land, air or water beast spirit; requires gilded acorn worth 200 GP."
+    ],
+    [
+      "Misty Step",
+      2,
+      "Bonus action",
+      "Self",
+      "Teleport up to 30 ft. to a visible unoccupied space."
+    ],
+    [
+      "Call Lightning",
+      3,
+      "Action",
+      "120 ft.",
+      "Concentration up to 10 minutes; Dexterity save for 3d10 lightning, half on success; repeat bolt with action."
+    ],
+    [
+      "Plant Growth",
+      3,
+      "Action",
+      "150 ft.",
+      "Choose plants in 100-ft. radius; movement costs 4 ft. per foot. Alternative 8-hour enrichment casting."
+    ]
+  ],
+  "equipment": [
+    "Sickle",
+    "Leather armor",
+    "Shield",
+    "Druidic focus",
+    "Herbalism kit",
+    "Explorer’s pack",
+    "205 GP; silver appears to be 9 SP (unconfirmed)"
+  ],
+  "attacks": [
+    [
+      "Sickle",
+      "Action",
+      "+5 to hit, 1d4+2 slashing; light simple melee weapon."
+    ],
+    [
+      "Opportunity Attack",
+      "Reaction",
+      "When a creature you can see leaves your reach using its movement, action, bonus action or reaction, make one melee attack."
+    ],
+    [
+      "Call Lightning — repeat bolt",
+      "Action",
+      "While concentrating, call another bolt; Dexterity save, 3d10 lightning, half on success."
+    ],
+    [
+      "Moonbeam — move",
+      "Action",
+      "While concentrating, move the beam up to 60 ft."
+    ]
+  ],
+  "notes": "Neutral; bonded to Nessian Woods. Three feet tall, vine-like hair, large brown hat, large hands and long fingernails, animal-skin clothes; speaks loudly. AC 13 retained from sheet despite leather and shield discrepancy. Spell DC and attack corrected by DM. Forest ancestry, Primal Order, feat, languages, prepared spell status, Lightning Bolt and blessing details pending. Recorded forms: Giant Frog, Poisonous Snake, Mule, Mastiff, Crab, Arctic Fox. No current HP or resource values stored. Rules summaries provisional."
+};
+window.therosAppendWildShape=function(parent,character){if(!character?.wildShape)return;const cfg=character.wildShape;const make=(tag,value)=>{const n=document.createElement(tag);if(value!==undefined)n.textContent=value;return n};const detail=(name)=>{const n=make('details');n.append(make('summary',name));return n};const list=(window.TherosCreatures||[]).filter(c=>c.statBlock?.type?.toLowerCase()==='beast'&&typeof c.cr==='number'&&c.cr<=cfg.maxCR&&(cfg.allowFly||(!c.statBlock.speed?.fly&&!/\\bfly\\b/i.test(c.speed||'')))).sort((a,b)=>a.cr-b.cr||a.name.localeCompare(b.name));for(const [cr,label] of [[0,'0'],[0.125,'⅛'],[0.25,'¼'],[0.5,'½']]){if(cr>cfg.maxCR)continue;const group=detail('CR '+label);for(const c of list.filter(x=>x.cr===cr)){const b=c.statBlock,card=detail(c.name);card.append(make('p',[b.size,b.type,'AC '+c.ac,'HP '+c.hp+' ('+c.dice+')',c.speed].filter(Boolean).join(' · ')));if(b.abilities)card.append(make('p',Object.entries(b.abilities).map(([k,v])=>k.toUpperCase()+' '+v.score+' (save '+(v.save>=0?'+':'')+v.save+')').join(' · ')));for(const k of ['skills','senses','languages','resistances','immunities','vulnerabilities','condition_immunities'])if(b[k])card.append(make('p',k.replaceAll('_',' ')+': '+(typeof b[k]==='object'?JSON.stringify(b[k]):b[k])));for(const a of c.abilities||[]){const sub=detail(a.type+' — '+a.name);sub.append(make('p',a.description));if(window.therosAppendSpells)window.therosAppendSpells(sub,a);card.append(sub)}group.append(card)}if(group.children.length===1)group.append(make('p','No verified eligible entries in the imported library.'));parent.append(group)}parent.append(make('p','Only imported stat blocks with known Beast type, CR and speed are listed. Missing catalogue entries are not classified here; imported rules are provisional.'));};
