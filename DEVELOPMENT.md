@@ -162,3 +162,5 @@ Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM
 - DM runtime rename button preserves initiative IDs and private creature references; public names update live. No Firebase changes.
 
 - Added Lrac's Xenagos Prism and Feed Souls reaction. Soul acceptance and charge tracked manually. No Firebase changes.
+
+- Shatter Minds deals half psychic damage on a successful Wisdom save.
