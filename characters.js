@@ -1479,3 +1479,215 @@ window.TherosPietyAudit.Celery={"Nylea":8,"Phenax":4,"Ephara":3,"Kruphix":3,"Kar
 
 window.TherosCharacters.Celery.spells.push(["Syluné's Viper",3,"Bonus action","Self","Gain 15 temporary HP and a climbing speed matching your speed. The spell ends if you have no temporary HP remaining. With a Magic action, make a ranged spell attack against a creature within 50 feet. A hit deals 1d6 force damage and poisons it until your next turn begins; it is incapacitated while poisoned by this effect. Each slot level above 3 adds 5 temporary HP and 1d6 damage."],["Aura of Vitality",3,"Action","Self","When the aura appears and at the start of each of your turns while it persists, choose one creature within the 30-foot emanation (including yourself) to regain 2d6 HP."]);
 window.TherosCharacters.Celery.features.find(f=>f[0]==='Circle of the Moon Spells')[2]='You can cast Starry Wisp, Cure Wounds, Moonbeam, Aura of Vitality and Conjure Animals while Wild Shaped.';
+
+window.TherosCharacters["Shr'k"]={
+  "name": "Shr'k",
+  "level": 5,
+  "species": "Orc",
+  "class": "Barbarian — Path of the Berserker",
+  "background": "Soldier",
+  "deity": "Mogis",
+  "ac": 13,
+  "maxHP": 51,
+  "speed": 40,
+  "proficiency": 3,
+  "abilities": [
+    [
+      "STR",
+      16
+    ],
+    [
+      "DEX",
+      12
+    ],
+    [
+      "CON",
+      14
+    ],
+    [
+      "INT",
+      11
+    ],
+    [
+      "WIS",
+      11
+    ],
+    [
+      "CHA",
+      8
+    ]
+  ],
+  "saveProficiencies": [
+    "STR",
+    "CON"
+  ],
+  "skillProficiencies": [
+    "Athletics",
+    "Perception",
+    "Intimidation"
+  ],
+  "expertise": [],
+  "slots": [],
+  "features": [
+    [
+      "Rage",
+      "Bonus action",
+      "Three uses; regain one on a short rest and all on a long rest. Without heavy armor, gain resistance to bludgeoning, piercing and slashing damage, advantage on Strength checks and saves, and +2 damage on Strength-based attacks. Cannot cast or concentrate on spells. Lasts until end of next turn; extend by attacking an enemy, forcing an enemy save, or taking a bonus action, up to 10 minutes. Ends early if incapacitated or heavy armor is donned."
+    ],
+    [
+      "Reckless Attack",
+      "Other combat ability",
+      "On your first attack on your turn, choose to gain advantage on Strength-based attack rolls until your next turn; attacks against you have advantage during that time."
+    ],
+    [
+      "Frenzy",
+      "Other combat ability",
+      "While raging, if you use Reckless Attack, the first target you hit on your turn with a Strength-based attack takes an extra 2d6 damage of the weapon or unarmed strike's type."
+    ],
+    [
+      "Extra Attack",
+      "Other combat ability",
+      "Attack twice instead of once when taking the Attack action."
+    ],
+    [
+      "Danger Sense",
+      "Other combat ability",
+      "Advantage on Dexterity saving throws unless incapacitated."
+    ],
+    [
+      "Primal Knowledge",
+      "Other combat ability",
+      "While raging, you can use Strength for Acrobatics, Intimidation, Perception, Stealth and Survival checks. Gain one additional Barbarian skill proficiency."
+    ],
+    [
+      "Fast Movement",
+      "Passive",
+      "Speed increases by 10 feet while not wearing heavy armor (included)."
+    ],
+    [
+      "Unarmored Defense",
+      "Passive",
+      "Without armor, AC equals 10 + Dexterity modifier + Constitution modifier; shields are allowed."
+    ],
+    [
+      "Adrenaline Rush",
+      "Bonus action",
+      "Dash and gain 3 temporary HP. Three uses, regain all on a short or long rest."
+    ],
+    [
+      "Relentless Endurance",
+      "Other combat ability",
+      "When reduced to 0 HP but not killed outright, drop to 1 HP instead. Once per long rest."
+    ],
+    [
+      "Darkvision",
+      "Passive",
+      "Darkvision 120 feet."
+    ],
+    [
+      "Savage Attacker",
+      "Other combat ability",
+      "Once per turn when you hit with a weapon, roll its damage dice twice and use either roll."
+    ],
+    [
+      "Grappler",
+      "Other combat ability",
+      "Once per turn when you hit with an Unarmed Strike as part of the Attack action, use both Damage and Grapple options. Advantage on attacks against creatures grappled by you. Moving a grappled creature of your size or smaller costs no extra movement."
+    ],
+    [
+      "Weapon Mastery",
+      "Other combat ability",
+      "Greataxe: Cleave — once per turn after a melee hit, make another melee attack against a different creature within 5 feet of the first and within reach; omit positive ability modifier from damage. Handaxe: Vex — on a damaging hit, advantage on your next attack against that creature before the end of your next turn."
+    ]
+  ],
+  "spells": [
+    [
+      "Searing Smite",
+      1,
+      "Bonus action",
+      "Self",
+      "Mogis grants two free castings per long rest using Constitution (DC 13). Cast immediately after hitting with a melee weapon or unarmed strike."
+    ],
+    [
+      "Disguise Self",
+      1,
+      "Action",
+      "Self",
+      "Phenax grants one free casting per long rest using Charisma (DC 10). Your shadow retains your original appearance."
+    ]
+  ],
+  "attacks": [
+    [
+      "Greataxe",
+      "Action",
+      "+6 to hit, reach 5 ft., 1d12+3 slashing (+2 while raging). Heavy, two-handed, Cleave."
+    ],
+    [
+      "Handaxe",
+      "Action",
+      "+6 to hit, 1d6+3 slashing (+2 while raging). Light, thrown (20/60 ft.), Vex."
+    ],
+    [
+      "Unarmed Strike",
+      "Action",
+      "+6 to hit; 4 bludgeoning damage (+2 while raging), or grapple/shove (DC 14)."
+    ],
+    [
+      "Opportunity Attack",
+      "Reaction",
+      "Make one melee attack against a visible creature leaving your reach using its movement, action, bonus action or reaction."
+    ]
+  ],
+  "equipment": [
+    "Greataxe",
+    "4 handaxes",
+    "Explorer's pack",
+    "Ruby ring",
+    "272 GP",
+    "10 SP"
+  ],
+  "notes": "Common, Orc.",
+  "piety": [
+    {
+      "deity": "Mogis",
+      "score": 3,
+      "blessings": [
+        {
+          "name": "Mogis's Devotee",
+          "description": "Cast Searing Smite without a spell slot twice per long rest using Constitution (DC 13)."
+        }
+      ]
+    },
+    {
+      "deity": "Phenax",
+      "score": 4,
+      "blessings": [
+        {
+          "name": "Phenax's Devotee",
+          "description": "Cast Disguise Self without a spell slot once per long rest using Charisma (DC 10). Your shadow retains your original appearance."
+        }
+      ]
+    },
+    {
+      "deity": "Ephara",
+      "score": 2,
+      "blessings": []
+    },
+    {
+      "deity": "Iroas",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Karametra",
+      "score": 1,
+      "blessings": []
+    },
+    {
+      "deity": "Erebos",
+      "score": -1,
+      "blessings": []
+    }
+  ]
+};
+window.TherosPietyAudit["Shr'k"]={"Mogis":3,"Phenax":4,"Ephara":2,"Iroas":1,"Karametra":1,"Erebos":-1};
