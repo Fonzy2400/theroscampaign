@@ -118,3 +118,6 @@ Level 5 Druid sheet and combat integration added. Wild Shape nested CR/beast ref
 
 ### Spellcasting and piety
 Character combat spell lists are nested under Spellcasting within Actions, Bonus Actions and Reactions; non-spell options remain direct. Character sheets and combat panels include Piety, with unlocked blessing labels showing current piety. Ecosynth's Nylea's Devotee grants three free Hunter's Mark castings per long rest. No resource automation or Firebase changes.
+
+
+Added static Piety working ledger and Recaps archive; shared attendance awards pending. No Firebase changes.

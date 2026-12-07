@@ -59,3 +59,6 @@ For each character:
 Interactive battle maps and token movement; continue physical maps.
 
 - [ ] Live-test universal Spellcasting and Piety dropdowns on Vida and Ecosynth; confirm remaining character piety scores.
+
+- Reconcile shared piety attendance and synchronize character sheets with ledger.
+- Low priority: Billiam level 5 Grave Domain cleric (2024).
