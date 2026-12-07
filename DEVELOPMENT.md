@@ -156,3 +156,5 @@ Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM
 - TV display now shows active public statuses between Name and Initiative, updated by the existing initiative listener. No Firebase changes.
 
 - Celery: Protection of the Mother is an Action with one manual encounter use. No Firebase changes.
+
+- Render Protection of the Mother flavor text in italics on sheet and combat menu.
