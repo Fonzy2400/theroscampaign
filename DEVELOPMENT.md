@@ -114,3 +114,7 @@ characters.js is the shared read-only source for Vida's character sheet and comb
 
 ### Ecosynth
 Level 5 Druid sheet and combat integration added. Wild Shape nested CR/beast reference uses imported stat blocks only; no resource or transformation automation. Unconfirmed sheet details noted. No Firebase changes.
+
+
+### Spellcasting and piety
+Character combat spell lists are nested under Spellcasting within Actions, Bonus Actions and Reactions; non-spell options remain direct. Character sheets and combat panels include Piety, with unlocked blessing labels showing current piety. Ecosynth's Nylea's Devotee grants three free Hunter's Mark castings per long rest. No resource automation or Firebase changes.

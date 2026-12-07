@@ -57,3 +57,5 @@ For each character:
 ## Deferred
 
 Interactive battle maps and token movement; continue physical maps.
+
+- [ ] Live-test universal Spellcasting and Piety dropdowns on Vida and Ecosynth; confirm remaining character piety scores.
