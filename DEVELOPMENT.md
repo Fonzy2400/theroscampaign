@@ -168,3 +168,5 @@ Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM
 - Shortened Xenagos Prism description by removing redundant charge explanation.
 
 - Consolidated Feed Souls and Shatter Minds into the Xenagos Prism dropdown; reaction cost retained.
+
+- Session 20 recap, piety and blessing updates; Gerry restoration not double counted. No Firebase changes.
