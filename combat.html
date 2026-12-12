@@ -45,7 +45,7 @@ body.dm-mode #turnControls{position:sticky;top:0;z-index:4;background:var(--back
 #list .resource-grid .resource-bar{min-height:26px;margin:0;box-sizing:border-box}
 #list .resource-grid{row-gap:8px;grid-template-columns:repeat(auto-fit,minmax(148px,1fr))}
 @media(max-width:350px){#list .resource-grid{grid-template-columns:1fr}}
-</style>
+.resource-tip{white-space:pre-line}</style>
 </head>
 <body>
 <nav><a href="index.html">Home</a><button id="loginToggle">DM Login</button><button id="logout" hidden>DM Logout</button><button id="tvDisplay" hidden>TV Display</button></nav>
@@ -117,6 +117,7 @@ function resourceRule(e,label){
  const aliases={'Find Steed':'Faithful Steed','Sorcery Points':'Font of Magic','Psionic Energy dice':'Psionic Energy','Psionic die recovery':'Psionic Energy','Lay on Hands HP':'Lay on Hands'};
  const target=aliases[key]||key;
  const all=ch&&window.TherosCombatAbilities?window.TherosCombatAbilities(ch):[];
+ if(label==='Sorcery Points'){const options=all.filter(a=>a.type.toLowerCase()==='metamagic'||/^(Convert Spell Slot|Create Spell Slot|Create Spell Slots|Font of Magic)$/.test(a.name));if(options.length)return options.map(a=>a.name+': '+a.description).join('\n\n');}
  const match=all.find(a=>a.name.toLowerCase()===target.toLowerCase())||all.find(a=>a.name.toLowerCase().startsWith(target.toLowerCase()));
  return match?.description||(/^Hit dice/i.test(label)?'Spend Hit Dice during a short rest to recover HP.':/^Level \d slots/.test(label)?'Spend or restore spell slots manually.':'Track remaining uses according to your character sheet.');
 }
