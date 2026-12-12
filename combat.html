@@ -45,7 +45,7 @@ body.dm-mode #turnControls{position:sticky;top:0;z-index:4;background:var(--back
 #list .resource-grid .resource-bar{min-height:26px;margin:0;box-sizing:border-box}
 #list .resource-grid{row-gap:8px;grid-template-columns:repeat(auto-fit,minmax(148px,1fr))}
 @media(max-width:350px){#list .resource-grid{grid-template-columns:1fr}}
-.resource-tip{white-space:pre-line}</style>
+.resource-tip{white-space:pre-line}.resource-tip{max-height:calc(100dvh - 16px);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}</style>
 </head>
 <body>
 <nav><a href="index.html">Home</a><button id="loginToggle">DM Login</button><button id="logout" hidden>DM Logout</button><button id="tvDisplay" hidden>TV Display</button></nav>
@@ -113,6 +113,8 @@ function encounterButton(label,fn){const b=document.createElement('button');b.ty
 
 function resourceRule(e,label){
  const ch=window.TherosCharacters?.[encounterName(e)];
+ const slot=label.match(/^Level (\d+) slots$/);
+ if(slot&&ch){const level=Number(slot[1]),groups=[];for(let n=level;n>=1;n--){const names=[...new Set((ch.spells||[]).filter(sp=>Number(sp[1])===n).map(sp=>sp[0]))].sort((a,b)=>a.localeCompare(b));if(names.length)groups.push((n===level?'Level '+n+' spells':'Level '+n+' spells using a higher slot')+':\n'+names.join('\n'))}return groups.join('\n\n')||'No spells recorded for this slot.';}
  const blessing=ch?.piety?.flatMap(g=>g.blessings||[]).find(b=>b.name.toLowerCase()===label.toLowerCase());
  if(blessing?.description)return blessing.description;
  const key=label.replace(/ free casts?$| free use$| slot recovery$/i,'');
@@ -158,7 +160,7 @@ function resourceIcon(label){
 function appendResourceGrid(box,e){
  const grid=document.createElement('div');grid.className='resource-grid';
  const pools=poolsFor(e);const slots=document.createElement('div');slots.className='resource-slots';const title=document.createElement('strong');title.textContent='Spell Slots';slots.append(title);
- const labelButton=(label)=>{const b=encounterButton(label,()=>{const old=document.querySelector('.resource-tip');if(old){const same=old.dataset.label===label;old.remove();if(same)return}const tip=document.createElement('div');tip.className='resource-tip';tip.dataset.label=label;tip.textContent=resourceRule(e,label);document.body.append(tip);const r=b.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(r.left,innerWidth-tip.offsetWidth-8))+'px';tip.style.top=Math.max(8,Math.min(r.bottom+4,innerHeight-tip.offsetHeight-8))+'px';setTimeout(()=>document.addEventListener('pointerdown',()=>tip.remove(),{once:true}),0)});b.className='resource-label';return b};
+ const labelButton=(label)=>{const b=encounterButton(label,()=>{const old=document.querySelector('.resource-tip');if(old){const same=old.dataset.label===label;old.remove();if(same)return}const tip=document.createElement('div');tip.className='resource-tip';tip.dataset.label=label;tip.textContent=resourceRule(e,label);document.body.append(tip);const r=b.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(r.left,innerWidth-tip.offsetWidth-8))+'px';tip.style.top=Math.max(8,Math.min(r.bottom+4,innerHeight-tip.offsetHeight-8))+'px';setTimeout(()=>{const dismiss=ev=>{if(tip.contains(ev.target))return;tip.remove();document.removeEventListener('pointerdown',dismiss)};document.addEventListener('pointerdown',dismiss)},0)});b.className='resource-label';return b};
  for(const [index,[label,max]] of pools.entries()){
  if(max<=0)continue;
  const value=resourceStates.get(e.id)?.['r'+index]??max;
