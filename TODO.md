@@ -1,86 +1,35 @@
 # Theros Campaign — TODO
 
-Last updated: 2026-12-04. Checked items are implemented, not necessarily fully regression-tested. See DEVELOPMENT.md.
+Updated 2026-12-11. Checked means implemented in repository source, not necessarily deployed or regression-tested.
 
-## Next priority: complete all eight character sheets
+## Implemented
+- [x] All eight roster sheets: Aristos, Celery, Cucumber, Ecosynth, Gerry WithaGee, Lrac, Shr'k, Vida.
+- [x] Billiam NPC sheet, NPC directory and DM combat integration.
+- [x] Shared character abilities, spellcasting and piety dropdowns; DM references include player-owned combatants.
+- [x] Initiative, ownership, HP, hidden identities, turn progression, death saves and targeted saving throws.
+- [x] Creature picker, reusable stat blocks, independent HP, DM ability modifiers and save bonuses, nested spell references.
+- [x] Creature and spell catalogues; missing-content checklists; supplied Luigi homebrew blocks.
+- [x] Manual encounter resource counters, public statuses and expandable status rules; DM runtime rename.
+- [x] Public TV display including statuses; responsive DM controls.
+- [x] Recaps archive, piety ledger, shared attendance awards and homepage story summary.
 
-- [ ] Aristos
-- [ ] Celery
-- [ ] Cucumber
-- [ ] Ecosynth — sheet and combat reference implemented; confirm outstanding sheet details and missing beast coverage
-- [ ] Gerry WithaGee
-- [ ] Lrac
-- [ ] Shr'k
-- [ ] Vida — prototype implemented; confirm remaining data and complete descriptions.
+## Remaining verification and content work
+- [ ] Confirm newer firestore.rules.txt is published in Firebase; test owner/DM resource and status permissions and cleanup.
+- [ ] Full multiplayer/mobile regression: persistence, ownership, turn rotation, saves, TV sync/fullscreen, navigation, reference dropdowns and resource counters.
+- [ ] Verify character sheets and combat integration against actual sheets; consult per-character notes.
+- [ ] Vida: weapon proficiencies, Spellfire Flare, Magic Initiate and remaining uncertain data.
+- [ ] Ecosynth: outstanding sheet details and missing beast coverage.
+- [ ] Aristos, Cucumber, Celery, Shr'k, Gerry, Lrac and Billiam: browser verification; Celery accepted by DM previously.
+- [ ] Cucumber expertise; Celery armor, ancestry and cantrip source; Shr'k Primal Knowledge skill and third weapon mastery; Gerry Fighting Style, origin feat and preparation choices.
+- [ ] Audit creature and spell libraries against supplied source material when available; use MISSING_STAT_BLOCKS.txt and MISSING_SPELLS.txt; verify non-SRD and Theros coverage, aliases, descriptions and licensing.
+- [ ] Verify piety ledger/sheet agreement and remaining blessing descriptions; no duplicate summary/full spell dropdowns.
+- [ ] Review DM overview and off-turn player presentation before changing design.
 
-For each character:
-- [ ] Collect current sheet, equipment, spells, feats, species/class features and campaign blessings.
-- [ ] Populate shared characters.js data and link the character sheet from Home.
-- [ ] Verify stats, proficiencies, attacks, spell levels, action types and resource capacities.
-- [ ] Confirm automatic combat integration and readable mobile dropdowns.
-- [ ] Supply verified 2024 rules descriptions where licensing permits; handle campaign and non-SRD content separately.
+## Deferred / approval required
+- [ ] Permanent character association or persistent resources beyond encounter.
+- [ ] Automated resource expenditure or action economy tracking; sorcery point tracking explicitly not required.
+- [ ] Interactive maps/token movement (physical maps remain).
+- [ ] Shared style/asset reorganization.
 
-## Implemented combat baseline
-
-- [x] Initiative, manual ordering, DM login, listening, clearing, individual removal, hidden identities.
-- [x] Roster selection and custom names; multiple owned combatants; DM-only/claimable party characters and release.
-- [x] Player HP, friendly public HP, hostile private HP, allegiance colors.
-- [x] Death save tracking and targeted saving throw requests, private DC, DM Pass/Fail and shared results.
-- [x] Turn progression, rounds, player Pass Turn, DM previous/next/set turn and late arrivals.
-- [x] Separate public TV display and responsive DM mobile controls.
-- [x] Shared Vida character data and combat ability dropdowns.
-- [x] Action subcategories for attacks and spell levels, collapsible; bonus actions, reactions and Other Combat Abilities.
-- [x] Metamagic and spell slot conversion descriptions; players track their own sorcery points.
-
-## Remaining combat and rules work
-
-- [ ] Verify full multiplayer/mobile regression, permissions, persistence, ownership, turn rotation, saves, TV sync/fullscreen and navigation.
-- [ ] Verify Vida's weapon proficiencies, Spellfire Flare, Magic Initiate choices and other uncertain sheet data.
-- [ ] Investigate local openly licensed 2024 SRD rules library; verify edition, coverage, license and attribution.
-- [ ] Reusable monster stat blocks and DM active-monster card; independent HP for each instance.
-- [ ] Review DM character information overview and off-turn player presentation after roster completion.
-
-## Earlier proposals — revisit before implementing
-
-- [ ] Persistent character resources and permanent character association, if useful.
-- [ ] Action/bonus action/reaction expenditure and reset tracking, if approved.
-- [ ] DM resource overview and automated expenditure, if approved. Sorcery point tracking is explicitly not required.
-- [ ] Recaps and Piety pages: scope not yet agreed.
-
-## Ongoing requirements
-
-- [ ] Preserve privacy, Firestore permissions, mobile usability, real-time synchronization and replaceable assets.
-- [ ] Centralize shared styles and organize assets when approved.
-- [ ] Keep hosting free where practical; flag costs before changes.
-- [ ] Maintain DEVELOPMENT.md and TODO.md.
-
-## Deferred
-
-Interactive battle maps and token movement; continue physical maps.
-
-- [ ] Live-test universal Spellcasting and Piety dropdowns on Vida and Ecosynth; confirm remaining character piety scores.
-
-- Reconcile shared piety attendance and synchronize character sheets with ledger.
-- Low priority: Billiam level 5 Grave Domain cleric (2024).
-
-- Shared attendance ruling resolved; verify remaining blessing descriptions and character sheet rendering.
-
-- Verify missing full spell records and imported spell text; never add duplicate summary/full dropdowns.
-
-- Aristos implemented; browser test pending.
-
-- Cucumber implemented; verify expertise and browser rendering.
-
-- Celery browser test; confirm armor, ancestry, cantrip source.
-
-- Verify DM reference menus for assigned and unassigned combatants in live browser. Celery accepted by DM.
-
-- Verify Shr'k live; select additional Primal Knowledge skill and third weapon mastery.
-
-- Verify Gerry live; confirm Fighting Style, origin feat and preparation choices; expand non-SRD Paladin spell coverage.
-
-- Publish updated firestore.rules.txt; live-test owner/DM resource and status permissions, clear/remove cleanup and mobile layout. Rules not deployed by GitHub.
-
-Billiam sheet and NPC combat integration implemented; live verification pending.
-
-- Lrac sheet implemented; all eight roster sheets available. See lrac-notes.txt for unresolved details.
+## Ongoing
+Preserve privacy, Firestore permissions, mobile usability, realtime synchronization, replaceable assets and free hosting. Maintain DEVELOPMENT.md, summary.txt and TODO.md. Current source takes precedence; report deployment and testing limitations.
