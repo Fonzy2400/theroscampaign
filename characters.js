@@ -93,7 +93,7 @@ window.TherosCharacters = {
       [
         "Magic Initiate",
         "Feat",
-        "Two cantrips and one level 1 spell; one free casting per long rest. Spell choices to confirm."
+        "Magic Initiate: cast Healing Word once per long rest without expending a spell slot. You can also cast it using spell slots."
       ],
       [
         "Karametra's blessing",
