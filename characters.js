@@ -279,11 +279,6 @@ window.TherosCharacters = {
         "Thrown (20/60 ft.), versatile; 1d6 piercing (1d8 two-handed); +0 to hit unless proficiency confirmed."
       ],
       [
-        "Dragon's Breath — exhale",
-        "Action",
-        "While affected by Dragon's Breath, exhale a 15-foot cone; Dexterity save, 3d6 chosen damage, half on success."
-      ],
-      [
         "Opportunity Attack",
         "Reaction",
         "When a visible creature leaves your reach using its movement, action, bonus action or reaction, make one melee attack before it leaves."
