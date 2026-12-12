@@ -113,6 +113,8 @@ function encounterButton(label,fn){const b=document.createElement('button');b.ty
 
 function resourceRule(e,label){
  const ch=window.TherosCharacters?.[encounterName(e)];
+ const blessing=ch?.piety?.flatMap(g=>g.blessings||[]).find(b=>b.name.toLowerCase()===label.toLowerCase());
+ if(blessing?.description)return blessing.description;
  const key=label.replace(/ free casts?$| free use$| slot recovery$/i,'');
  const aliases={'Find Steed':'Faithful Steed','Sorcery Points':'Font of Magic','Psionic Energy dice':'Psionic Energy','Psionic die recovery':'Psionic Energy','Lay on Hands HP':'Lay on Hands'};
  const target=aliases[key]||key;
