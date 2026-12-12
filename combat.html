@@ -128,7 +128,7 @@ function resourceRule(e,label){
  const features=(ch?.features||[]).map(([name,type,description])=>({name,type,description}));
  const candidates=[...all,...features];
  const match=candidates.find(a=>a.name.toLowerCase()===target.toLowerCase())||candidates.find(a=>a.name.toLowerCase().startsWith(target.toLowerCase()));
- return match?.description||(/^Hit dice/i.test(label)?'During a short rest, spend one or more Hit Dice. For each die, roll it and add your Constitution modifier. Regain that many HP (minimum 1 HP per die). Decide whether to spend another die after each roll. Regain all expended Hit Dice on a long rest.':/^Level \d slots/.test(label)?'Spend or restore spell slots manually.':'No rules description recorded for this resource.');
+ return match?.description||(/^Hit dice/i.test(label)?'Short rest: heal one Hit Die + CON modifier per die spent. Regain all Hit Dice on a long rest.':/^Level \d slots/.test(label)?'Spend or restore spell slots manually.':'No rules description recorded for this resource.');
 }
 function resourceIcon(label){
  const god=label.match(/^(\w+)'s (Devotee|Votary)$/);
