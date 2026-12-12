@@ -120,3 +120,6 @@ Imported four supplied Luigi encounter homebrew stat blocks, variable Boo HP, DM
 - Session 20 recap, piety and blessing updates; Gerry restoration not double counted. No Firebase changes.
 
 - DM creature reference cards now display all six ability modifiers and saving throw bonuses (source verified 2026-12-11).
+
+
+Encounter resource UI (22953f5): compact responsive token grid, fixed spell-slot rows, themed SVG tokens, Scryfall Theros card-art deity tokens, label tooltips sourced from character abilities where matched, and Lay on Hands bars. Lrac's 25-point pool appended without changing prior indices. Existing Firestore schema and permissions unchanged. JavaScript parse check passed; live mobile/multiplayer, portrait loading/cropping and full character-pool audit remain to verify. External portrait URLs are centralized in resourceIcon in combat.html.
