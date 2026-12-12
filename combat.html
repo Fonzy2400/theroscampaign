@@ -251,5 +251,5 @@ $('beginTurn').onclick=()=>action(async()=>{if(!dm)return;const order=orderedEnt
 $('prevTurn').onclick=()=>advanceTurn(-1);$('nextTurn').onclick=()=>advanceTurn(1);$('passTurn').onclick=()=>advanceTurn(1);
 onSnapshot(turnRef,s=>{turn=s.data()||{};turnReady=true;render();reconcileTurn()},error);
 </script>
-</body>
+<script src="condition-tooltips.js?v=1"></script></body>
 </html>
