@@ -114,7 +114,7 @@ function encounterButton(label,fn){const b=document.createElement('button');b.ty
 function resourceRule(e,label){
  const ch=window.TherosCharacters?.[encounterName(e)];
  const slot=label.match(/^Level (\d+) slots$/);
- if(slot&&ch){const level=Number(slot[1]),groups=[];for(let n=level;n>=1;n--){const names=[...new Set((ch.spells||[]).filter(sp=>Number(sp[1])===n).map(sp=>sp[0]))].sort((a,b)=>a.localeCompare(b));if(names.length)groups.push((n===level?'Level '+n+' spells':'Level '+n+' spells using a higher slot')+':\n'+names.join('\n'))}return groups.join('\n\n')||'No spells recorded for this slot.';}
+ if(slot&&ch){const level=Number(slot[1]);const names=[...new Set((ch.spells||[]).filter(sp=>Number(sp[1])===level).map(sp=>sp[0]))].sort((a,b)=>a.localeCompare(b));return names.join('\n')||'No spells recorded at this level.';}
  const blessing=ch?.piety?.flatMap(g=>g.blessings||[]).find(b=>b.name.toLowerCase()===label.toLowerCase());
  if(blessing?.description)return blessing.description;
  const key=label.replace(/ free casts?$| free use$| slot recovery$/i,'');
