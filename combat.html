@@ -118,12 +118,17 @@ function resourceRule(e,label){
  const blessing=ch?.piety?.flatMap(g=>g.blessings||[]).find(b=>b.name.toLowerCase()===label.toLowerCase());
  if(blessing?.description)return blessing.description;
  const key=label.replace(/ free casts?$| free use$| slot recovery$/i,'');
- const aliases={'Find Steed':'Faithful Steed','Sorcery Points':'Font of Magic','Psionic Energy dice':'Psionic Energy','Psionic die recovery':'Psionic Energy','Lay on Hands HP':'Lay on Hands'};
+ const aliases={'Find Steed':'Faithful Steed','Sorcery Points':'Font of Magic','Psionic Energy dice':'Psionic Energy','Psionic die recovery':'Recover Psionic Energy Die','Luck points':'Lucky','Circle spell':'Natural Recovery','Lay on Hands HP':'Lay on Hands'};
  const target=aliases[key]||key;
  const all=ch&&window.TherosCombatAbilities?window.TherosCombatAbilities(ch):[];
  if(label==='Sorcery Points'){const options=all.filter(a=>a.type.toLowerCase()==='metamagic'||/^(Convert Spell Slot|Create Spell Slot|Create Spell Slots|Font of Magic)$/.test(a.name));if(options.length)return options.map(a=>a.name+': '+a.description).join('\n\n');}
- const match=all.find(a=>a.name.toLowerCase()===target.toLowerCase())||all.find(a=>a.name.toLowerCase().startsWith(target.toLowerCase()));
- return match?.description||(/^Hit dice/i.test(label)?'Spend Hit Dice during a short rest to recover HP.':/^Level \d slots/.test(label)?'Spend or restore spell slots manually.':'Track remaining uses according to your character sheet.');
+ if(label==='Psionic Energy dice')return 'Six d8 Psionic Energy Dice. Regain all on a long rest. Psychic Whispers: roll a die to establish telepathy for that many hours; first use per long rest is free. Psi-Bolstered Knack: after failing a proficient skill or tool check, add a d8; expend it only if the check succeeds.';
+ if(label==='Lay on Hands HP')return 'Bonus action: restore HP by touch from your 25 HP pool, or expend 5 HP from the pool to remove the Poisoned condition. Regain the pool on a long rest.';
+ if(label==='Circle spell free cast')return 'Cast one prepared Circle spell without expending a spell slot once per long rest.';
+ const features=(ch?.features||[]).map(([name,type,description])=>({name,type,description}));
+ const candidates=[...all,...features];
+ const match=candidates.find(a=>a.name.toLowerCase()===target.toLowerCase())||candidates.find(a=>a.name.toLowerCase().startsWith(target.toLowerCase()));
+ return match?.description||(/^Hit dice/i.test(label)?'Spend Hit Dice during a short rest to recover HP.':/^Level \d slots/.test(label)?'Spend or restore spell slots manually.':'No rules description recorded for this resource.');
 }
 function resourceIcon(label){
  const god=label.match(/^(\w+)'s (Devotee|Votary)$/);
