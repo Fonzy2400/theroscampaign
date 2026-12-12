@@ -33,3 +33,6 @@ Updated 2026-12-11. Checked means implemented in repository source, not necessar
 
 ## Ongoing
 Preserve privacy, Firestore permissions, mobile usability, realtime synchronization, replaceable assets and free hosting. Maintain DEVELOPMENT.md, summary.txt and TODO.md. Current source takes precedence; report deployment and testing limitations.
+
+
+Encounter resource UI (22953f5): compact responsive token grid, fixed spell-slot rows, themed SVG tokens, Scryfall Theros card-art deity tokens, label tooltips sourced from character abilities where matched, and Lay on Hands bars. Lrac's 25-point pool appended without changing prior indices. Existing Firestore schema and permissions unchanged. JavaScript parse check passed; live mobile/multiplayer, portrait loading/cropping and full character-pool audit remain to verify. External portrait URLs are centralized in resourceIcon in combat.html.
