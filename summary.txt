@@ -38,3 +38,6 @@ User plans to supply Monster Manual, Player's Handbook and Mythic Odysseys of Th
 
 DEFERRED
 Interactive maps/token movement, automatic resource/action tracking, permanent character accounts. Do not expand scope without approval.
+
+
+Encounter resource UI (22953f5): compact responsive token grid, fixed spell-slot rows, themed SVG tokens, Scryfall Theros card-art deity tokens, label tooltips sourced from character abilities where matched, and Lay on Hands bars. Lrac's 25-point pool appended without changing prior indices. Existing Firestore schema and permissions unchanged. JavaScript parse check passed; live mobile/multiplayer, portrait loading/cropping and full character-pool audit remain to verify. External portrait URLs are centralized in resourceIcon in combat.html.
