@@ -14,6 +14,7 @@ Updated 2026-12-11. Checked means implemented in repository source, not necessar
 - [x] Recaps archive, piety ledger, shared attendance awards and homepage story summary.
 
 ## Remaining verification and content work
+- [ ] Populate the remaining 32 of 504 2024 creatures using TXT only (no PDF): [REMAINING_2024_CREATURES.txt](REMAINING_2024_CREATURES.txt). Audit previously imported partial entries separately.
 - [ ] Confirm newer firestore.rules.txt is published in Firebase; test owner/DM resource and status permissions and cleanup.
 - [ ] Full multiplayer/mobile regression: persistence, ownership, turn rotation, saves, TV sync/fullscreen, navigation, reference dropdowns and resource counters.
 - [ ] Verify character sheets and combat integration against actual sheets; consult per-character notes.
