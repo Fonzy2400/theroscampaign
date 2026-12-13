@@ -4,13 +4,13 @@ Name matches only; some entries may be SRD equivalents under different names. No
 Theros: no separate spell list verified; review Mythic Odysseys of Theros PDF when available.
 
 CANTRIPS
-[ ] Blade Ward
-[ ] Friends
-[ ] Mind Sliver
-[ ] Thorn Whip
-[ ] Thunderclap
-[ ] Toll the Dead
-[ ] Word of Radiance
+[x] Blade Ward
+[x] Friends
+[x] Mind Sliver
+[x] Thorn Whip
+[x] Thunderclap
+[x] Toll the Dead
+[x] Word of Radiance
 
 LEVEL 1
 [ ] Armor of Agathys
