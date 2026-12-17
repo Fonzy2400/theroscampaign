@@ -1,6 +1,6 @@
 import {db,auth,onAuthStateChanged} from './character-state.js?v=1';
 import {collection,doc,setDoc,deleteDoc,writeBatch,runTransaction} from 'https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js';
-import {dm,el,button,tip,data,rows,changed,roster,editor} from './campaign-prep.js?v=2';
+import {dm,el,button,tip,data,rows,changed,roster,editor} from './campaign-prep.js?v=tap-tip-1';
 const root=el('section');root.className='prep';document.querySelector('main').append(root);
 const input=(value='',type='text')=>{const n=el('input');n.type=type;n.value=value;return n};
 const label=(name,n)=>{const l=el('label',name+' ');l.append(n);return l};
