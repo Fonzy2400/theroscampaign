@@ -117,3 +117,10 @@ onSnapshot(settings,s=>{saved=s.data()?.characterState?.[key]||{};ready=true;dra
 onSnapshot(pub,s=>{entries=s.docs.map(d=>({...d.data(),id:d.id}));select()});
 onAuthStateChanged(auth,u=>{offOwn?.();offOwn=null;owned=new Set();dm=u?.uid===DM_UID;if(u&&!dm)offOwn=onSnapshot(query(ownership,where('uid','==',u.uid)),s=>{owned=new Set(s.docs.map(d=>d.id));select()});select()});
 draw();
+
+import {tip as assignedTip,button as assignedButton,dm as isPrepDM} from './campaign-prep.js?v=2';
+import {collection,deleteDoc} from 'https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js';
+const assignedHolder=document.createElement('section');assignedHolder.className='prep';holder.after(assignedHolder);
+onSnapshot(collection(db,'assignedItems',key,'items'),snap=>{assignedHolder.replaceChildren();if(snap.empty)return;const heading=document.createElement('h3');heading.textContent='DM-assigned equipment';assignedHolder.append(heading);for(const d of snap.docs){const item=d.data(),row=document.createElement('div');row.append(assignedTip(item.name+' × '+item.quantity,item.description));if(isPrepDM())row.append(assignedButton('Remove',()=>deleteDoc(d.ref)));assignedHolder.append(row)}});
+const adjustments=document.createElement('section');adjustments.className='prep';assignedHolder.after(adjustments);
+onSnapshot(collection(db,'currencyAdjustments',key,'transactions'),snap=>{adjustments.replaceChildren();const totals={CP:0,SP:0,GP:0,PP:0};for(const d of snap.docs){const v=d.data();if(v.name in totals)totals[v.name]+=v.quantity||0}if(snap.empty)return;adjustments.textContent='DM currency adjustments: '+Object.entries(totals).map(([k,v])=>k+' '+(v>=0?'+':'')+v).join(' · ');});
