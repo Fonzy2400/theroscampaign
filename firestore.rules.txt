@@ -150,5 +150,60 @@ service cloud.firestore {
       allow create, update: if isDM() || validSavingThrowSubmission(saveId, creatureId);
       allow delete: if isDM();
     }
+
+    match /customCreatures/{entryId} {
+      allow read: if true;
+      allow write: if isDM();
+    }
+
+    match /customNPCs/{entryId} {
+      allow read: if true;
+      allow write: if isDM();
+    }
+
+    match /customSpells/{entryId} {
+      allow read: if true;
+      allow write: if isDM();
+    }
+
+    match /customItems/{entryId} {
+      allow read: if true;
+      allow write: if isDM();
+    }
+
+    match /privateCatalogue/{document=**} {
+      allow read, write: if isDM();
+    }
+
+    match /encounterTemplates/{document=**} {
+      allow read, write: if isDM();
+    }
+
+    match /encounterInstances/{document=**} {
+      allow read, write: if isDM();
+    }
+
+    match /publicEncounters/{document=**} {
+      allow read: if true;
+      allow write: if isDM();
+    }
+
+    match /assignedItems/{characterId}/items/{itemId} {
+      allow read: if true;
+      allow write: if isDM();
+    }
+
+    match /currencyAdjustments/{characterId}/transactions/{transactionId} {
+      allow read: if true;
+      allow write: if isDM();
+    }
+
+    match /privateNPCInventories/{document=**} {
+      allow read, write: if isDM();
+    }
+
+    match /dmTransactions/{document=**} {
+      allow read, write: if isDM();
+    }
   }
 }
